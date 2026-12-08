@@ -69,7 +69,7 @@ public class EnemyBase : MonoBehaviour, IDamageable
         int tier = LevelInfo.Current != null ? LevelInfo.Current.levelIndex : 0;
         if (tier > 0)
         {
-            maxHp = Mathf.RoundToInt(maxHp * (1f + 0.15f * tier));
+            maxHp = Mathf.RoundToInt(maxHp * (1f + 0.2f * tier));
             hp = maxHp;
             patrolSpeed *= 1f + 0.04f * tier;
             chaseSpeed *= 1f + 0.04f * tier;

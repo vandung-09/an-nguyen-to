@@ -156,7 +156,7 @@ public class PlayerCombat : MonoBehaviour
             if (TargetAhead(3.5f) && !TargetAhead(1.2f)) controller.Lunge(controller.Facing * LungeSpeed[stage], LungeTime[stage]);
             yield return new WaitForSeconds(stage == 2 ? windup + 0.015f : windup);
             Sound.Play(stage == 0 ? slash1Sound : stage == 1 ? slash2Sound : slash3Sound, stage == 2 ? 0.75f : 0.6f);
-            Strike(damage[stage] + (Has(3) && stage == 2 ? SigilBalance.FireFinisherBonus : 0), hitSize, hitOffset, HitSource.Sword, stage);
+            Strike(damage[stage] + SigilBalance.DamageBonus + (Has(3) && stage == 2 ? SigilBalance.FireFinisherBonus : 0), hitSize, hitOffset, HitSource.Sword, stage);
 
             bool last = stage >= damage.Length - 1;
             float t = 0f, rec = recover[stage];
@@ -218,8 +218,8 @@ public class PlayerCombat : MonoBehaviour
         {
             Sound.Play(slash2Sound, 0.48f);
             Sound.Play(geyserSound, 0.19f);
-            PlayerArrow.Fire(hand + new Vector2(f * 0.55f, 0.11f), f, hitMask, ground, SigilBalance.WindArrowPower, body, hitSound, landSound, true, 4f);
-            PlayerArrow.Fire(hand + new Vector2(f * 0.55f, -0.11f), f, hitMask, ground, SigilBalance.WindArrowPower, body, hitSound, landSound, true, -4f);
+            PlayerArrow.Fire(hand + new Vector2(f * 0.55f, 0.11f), f, hitMask, ground, SigilBalance.WindArrowPower + SigilBalance.DamageBonus, body, hitSound, landSound, true, 4f);
+            PlayerArrow.Fire(hand + new Vector2(f * 0.55f, -0.11f), f, hitMask, ground, SigilBalance.WindArrowPower + SigilBalance.DamageBonus, body, hitSound, landSound, true, -4f);
             SigilFx.Dot(hand, Vector2.zero, new Color(0.75f, 1f, 0.9f, 0.9f), new Color(0.4f, 0.9f, 0.7f, 0f), 0.22f, 1.8f, true, 0f, body, 4);
             for (int i = 0; i < 10; i++)
             {
@@ -231,7 +231,7 @@ public class PlayerCombat : MonoBehaviour
         else
         {
             Sound.Play(slash1Sound, 0.42f);
-            PlayerArrow.Fire(hand + new Vector2(f * 0.55f, 0f), f, hitMask, ground, SigilBalance.ArrowPower, body, hitSound, landSound);
+            PlayerArrow.Fire(hand + new Vector2(f * 0.55f, 0f), f, hitMask, ground, SigilBalance.ArrowPower + SigilBalance.DamageBonus, body, hitSound, landSound);
         }
         if (nockR != null) { Destroy(nockR.gameObject); nockR = null; }
         if (nock2R != null) { Destroy(nock2R.gameObject); nock2R = null; }

@@ -31,7 +31,7 @@ public class ShopUI : MonoBehaviour
     public TMP_Text coinText;
     public Row[] rows;
 
-    public const int MaxPotions = 3;
+    public const int MaxPotions = 5;
     public const int PotionPrice = 20;
     public const int MaxHearts = 5;
     static readonly int[] HeartPrices = { 80, 130, 190, 260, 340 };

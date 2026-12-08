@@ -32,6 +32,19 @@ public static class SigilBalance
     public const float BurnSeconds = 3f;
     public const float BurnTick = 1f;
     public const int BurnDamage = 1;
+
+    public const int SigilsPerDamage = 2;
+
+    public static int DamageBonus
+    {
+        get
+        {
+            if (GameManager.Instance == null) return 0;
+            int owned = 0;
+            foreach (bool has in GameManager.Instance.Data.sigils) if (has) owned++;
+            return owned / SigilsPerDamage;
+        }
+    }
 }
 
 public class SigilAura : MonoBehaviour
