@@ -1,0 +1,728 @@
+fileFormatVersion: 2
+guid: 96286e2db578b21468d38eef9b2feffa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7433427846090997629
+    second: Water_Near_T_0
+  - first:
+      213: -166130429777769721
+    second: Water_Near_T_1
+  - first:
+      213: 2003790005963546653
+    second: Water_Near_T_2
+  - first:
+      213: 8460427367296343026
+    second: Water_Near_T_3
+  - first:
+      213: -8266900293212178839
+    second: Water_Near_T_4
+  - first:
+      213: 3360810879810093828
+    second: Water_Near_T_5
+  - first:
+      213: -5748789149571650092
+    second: Water_Near_T_6
+  - first:
+      213: -7604457088917344657
+    second: Water_Near_T_7
+  - first:
+      213: -7217754339768613999
+    second: Water_Near_T_8
+  - first:
+      213: 7416293010867593301
+    second: Water_Near_T_9
+  - first:
+      213: -3959741296216025884
+    second: Water_Near_T_10
+  - first:
+      213: 2063522860807174271
+    second: Water_Near_T_11
+  - first:
+      213: 1963515777656015925
+    second: Water_Near_T_12
+  - first:
+      213: -270885937602166093
+    second: Water_Near_T_13
+  - first:
+      213: -8996039311074460537
+    second: Water_Near_T_14
+  - first:
+      213: 6168175461035889968
+    second: Water_Near_T_15
+  - first:
+      213: -3270025693006658285
+    second: Water_Near_T_16
+  - first:
+      213: 3045814220251769785
+    second: Water_Near_T_17
+  - first:
+      213: -1105462326432444460
+    second: Water_Near_T_18
+  - first:
+      213: -1169513867130471777
+    second: Water_Near_T_19
+  - first:
+      213: 1457080028453940756
+    second: Water_Near_T_20
+  - first:
+      213: 7406390029183107085
+    second: Water_Near_T_21
+  - first:
+      213: -9011247868135682517
+    second: Water_Near_T_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Water_Near_T_0
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 570
+        width: 38
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380cf3a02c827d890800000000000000
+      internalID: -7433427846090997629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 553
+        width: 74
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b86ba1149c1bdf0800000000000000
+      internalID: -166130429777769721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_2
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 565
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d106fe5d464eecb10800000000000000
+      internalID: 2003790005963546653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_3
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 532
+        width: 72
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb11b38dd9796570800000000000000
+      internalID: 8460427367296343026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_4
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 16
+        width: 405
+        height: 542
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966f385bbf1164d80800000000000000
+      internalID: -8266900293212178839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_5
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 16
+        width: 513
+        height: 503
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403495850bff3ae20800000000000000
+      internalID: 3360810879810093828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_6
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 439
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd69231ab23830b0800000000000000
+      internalID: -5748789149571650092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_7
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 243
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e6169519a877690800000000000000
+      internalID: -7604457088917344657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_8
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 330
+        width: 37
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193ce065ba265db90800000000000000
+      internalID: -7217754339768613999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_9
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 296
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550a9fe3337fbe660800000000000000
+      internalID: 7416293010867593301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_10
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 376
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4599c454c2c09c0800000000000000
+      internalID: -3959741296216025884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_11
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 275
+        width: 81
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f783f40eb1b13ac10800000000000000
+      internalID: 2063522860807174271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 313
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ccf06523fcf3b10800000000000000
+      internalID: 1963515777656015925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_13
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 376
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2039accae9d3cf0800000000000000
+      internalID: -270885937602166093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_14
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 297
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78cf4fdd8e5a72380800000000000000
+      internalID: -8996039311074460537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_15
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 298
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0355353c6e2c99550800000000000000
+      internalID: 6168175461035889968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_16
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 230
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31500f125f88e92d0800000000000000
+      internalID: -3270025693006658285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_17
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 234
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bba0f955e7e44a20800000000000000
+      internalID: 3045814220251769785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_18
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 127
+        width: 67
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfca600fdb98a0f0800000000000000
+      internalID: -1105462326432444460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_19
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 198
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a7bcd855d05cfe0800000000000000
+      internalID: -1169513867130471777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_20
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 185
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e2051e096983410800000000000000
+      internalID: 1457080028453940756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_21
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 144
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d004475ad78c8c660800000000000000
+      internalID: 7406390029183107085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Near_T_22
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 102
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ec6ccbecd91f280800000000000000
+      internalID: -9011247868135682517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Water_Near_T_0: -7433427846090997629
+      Water_Near_T_1: -166130429777769721
+      Water_Near_T_10: -3959741296216025884
+      Water_Near_T_11: 2063522860807174271
+      Water_Near_T_12: 1963515777656015925
+      Water_Near_T_13: -270885937602166093
+      Water_Near_T_14: -8996039311074460537
+      Water_Near_T_15: 6168175461035889968
+      Water_Near_T_16: -3270025693006658285
+      Water_Near_T_17: 3045814220251769785
+      Water_Near_T_18: -1105462326432444460
+      Water_Near_T_19: -1169513867130471777
+      Water_Near_T_2: 2003790005963546653
+      Water_Near_T_20: 1457080028453940756
+      Water_Near_T_21: 7406390029183107085
+      Water_Near_T_22: -9011247868135682517
+      Water_Near_T_3: 8460427367296343026
+      Water_Near_T_4: -8266900293212178839
+      Water_Near_T_5: 3360810879810093828
+      Water_Near_T_6: -5748789149571650092
+      Water_Near_T_7: -7604457088917344657
+      Water_Near_T_8: -7217754339768613999
+      Water_Near_T_9: 7416293010867593301
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

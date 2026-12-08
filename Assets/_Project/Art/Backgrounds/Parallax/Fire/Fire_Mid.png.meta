@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: 52e62f875123fa440876041c5c4c8994
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3304018219738396978
+    second: Fire_Mid_0
+  - first:
+      213: 9179004428827678487
+    second: Fire_Mid_1
+  - first:
+      213: -2252101609232062402
+    second: Fire_Mid_2
+  - first:
+      213: -8864000591796467449
+    second: Fire_Mid_3
+  - first:
+      213: 7378635581484458960
+    second: Fire_Mid_4
+  - first:
+      213: 1036564494482957765
+    second: Fire_Mid_5
+  - first:
+      213: 2156907510165363188
+    second: Fire_Mid_6
+  - first:
+      213: 928555996995627105
+    second: Fire_Mid_7
+  - first:
+      213: -9221463407127614472
+    second: Fire_Mid_8
+  - first:
+      213: -3869760450696010410
+    second: Fire_Mid_9
+  - first:
+      213: -2234457413579877791
+    second: Fire_Mid_10
+  - first:
+      213: -8630845292907820995
+    second: Fire_Mid_11
+  - first:
+      213: -2150018392333115961
+    second: Fire_Mid_12
+  - first:
+      213: 221267691401595399
+    second: Fire_Mid_13
+  - first:
+      213: -8223325576356064847
+    second: Fire_Mid_14
+  - first:
+      213: 7978946684660198291
+    second: Fire_Mid_15
+  - first:
+      213: -8791820047120906609
+    second: Fire_Mid_16
+  - first:
+      213: -1106704240796838366
+    second: Fire_Mid_17
+  - first:
+      213: 8606225408973745729
+    second: Fire_Mid_18
+  - first:
+      213: 7088694542508937792
+    second: Fire_Mid_19
+  - first:
+      213: 3729970728360841874
+    second: Fire_Mid_20
+  - first:
+      213: 4595380449555010522
+    second: Fire_Mid_21
+  - first:
+      213: 8277275519848018322
+    second: Fire_Mid_22
+  - first:
+      213: -8730928831586511256
+    second: Fire_Mid_23
+  - first:
+      213: 2880883955907883725
+    second: Fire_Mid_24
+  - first:
+      213: 7102670170122609764
+    second: Fire_Mid_25
+  - first:
+      213: 4546900076639169961
+    second: Fire_Mid_26
+  - first:
+      213: 2459289196700657329
+    second: Fire_Mid_27
+  - first:
+      213: -6289997964279280290
+    second: Fire_Mid_28
+  - first:
+      213: 1575932610218243874
+    second: Fire_Mid_29
+  - first:
+      213: -5061955577546665103
+    second: Fire_Mid_30
+  - first:
+      213: -6836043761324483040
+    second: Fire_Mid_31
+  - first:
+      213: 1956222859657551833
+    second: Fire_Mid_32
+  - first:
+      213: -3511023033287670256
+    second: Fire_Mid_33
+  - first:
+      213: 1164276738116262022
+    second: Fire_Mid_34
+  - first:
+      213: 8704586877443312049
+    second: Fire_Mid_35
+  - first:
+      213: 5078481142474372090
+    second: Fire_Mid_36
+  - first:
+      213: -5223040811515271059
+    second: Fire_Mid_37
+  - first:
+      213: 5547182008842878810
+    second: Fire_Mid_38
+  - first:
+      213: -119011747496302595
+    second: Fire_Mid_39
+  - first:
+      213: 8378204987752459346
+    second: Fire_Mid_40
+  - first:
+      213: -7683485048984256814
+    second: Fire_Mid_41
+  - first:
+      213: 6746473986465819023
+    second: Fire_Mid_42
+  - first:
+      213: -7958090612681548067
+    second: Fire_Mid_43
+  - first:
+      213: -5609640144330364687
+    second: Fire_Mid_44
+  - first:
+      213: 4498080841105946729
+    second: Fire_Mid_45
+  - first:
+      213: -3539043570849612513
+    second: Fire_Mid_46
+  - first:
+      213: 5708621513591808748
+    second: Fire_Mid_47
+  - first:
+      213: 3256902077430058075
+    second: Fire_Mid_48
+  - first:
+      213: -4634284522387138602
+    second: Fire_Mid_49
+  - first:
+      213: -3311700201871695083
+    second: Fire_Mid_50
+  - first:
+      213: -8765585599527251434
+    second: Fire_Mid_51
+  - first:
+      213: -3554089178180718337
+    second: Fire_Mid_52
+  - first:
+      213: -7730769329421313520
+    second: Fire_Mid_53
+  - first:
+      213: -7025615496112982632
+    second: Fire_Mid_54
+  - first:
+      213: 1222685763077249816
+    second: Fire_Mid_55
+  - first:
+      213: 4493715199638394685
+    second: Fire_Mid_56
+  - first:
+      213: 3860758972580268175
+    second: Fire_Mid_57
+  - first:
+      213: -4688107900182101987
+    second: Fire_Mid_58
+  - first:
+      213: -6888815962806059286
+    second: Fire_Mid_59
+  - first:
+      213: 8850383330199805635
+    second: Fire_Mid_60
+  - first:
+      213: 9010615575368343015
+    second: Fire_Mid_61
+  - first:
+      213: -630801458720354386
+    second: Fire_Mid_62
+  - first:
+      213: 6741775707874095431
+    second: Fire_Mid_63
+  - first:
+      213: 7047487664255256051
+    second: Fire_Mid_64
+  - first:
+      213: -467468486575338606
+    second: Fire_Mid_65
+  - first:
+      213: 5740724564531890216
+    second: Fire_Mid_66
+  - first:
+      213: 3327072744163523839
+    second: Fire_Mid_67
+  - first:
+      213: -7637924944484313311
+    second: Fire_Mid_68
+  - first:
+      213: 3255806975055020986
+    second: Fire_Mid_69
+  - first:
+      213: -7137941319168204535
+    second: Fire_Mid_70
+  - first:
+      213: 7367852148515787632
+    second: Fire_Mid_71
+  - first:
+      213: 2469299661463267497
+    second: Fire_Mid_72
+  - first:
+      213: -6260738658897675521
+    second: Fire_Mid_73
+  - first:
+      213: -447713293808655998
+    second: Fire_Mid_74
+  - first:
+      213: 1392316850988100965
+    second: Fire_Mid_75
+  - first:
+      213: -7740561354269046085
+    second: Fire_Mid_76
+  - first:
+      213: 6027737461461558185
+    second: Fire_Mid_77
+  - first:
+      213: -3702007023467280661
+    second: Fire_Mid_78
+  - first:
+      213: 2369516911929904131
+    second: Fire_Mid_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fire_Mid_0
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 560
+        width: 36
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239fceeb01b3add20800000000000000
+      internalID: 3304018219738396978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_1
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 552
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717d20445ef526f70800000000000000
+      internalID: 9179004428827678487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_2
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 560
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3823afb48deeb0e0800000000000000
+      internalID: -2252101609232062402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_3
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 463
+        width: 170
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7098e1ddc6ebcf480800000000000000
+      internalID: -8864000591796467449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_4
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 554
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d36079b7fd266660800000000000000
+      internalID: 7378635581484458960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_5
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 460
+        width: 90
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c560707aed926e00800000000000000
+      internalID: 1036564494482957765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_6
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 552
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f957c4e3ffdeed10800000000000000
+      internalID: 2156907510165363188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_7
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 556
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168abf272c4e2ec00800000000000000
+      internalID: 928555996995627105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_8
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 555
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb25ec73e7c60080800000000000000
+      internalID: -9221463407127614472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_9
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 560
+        width: 39
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655a86a7f59db4ac0800000000000000
+      internalID: -3869760450696010410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_10
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 517
+        width: 70
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16255dd22dc9df0e0800000000000000
+      internalID: -2234457413579877791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_11
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 543
+        width: 11
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3880ec2fe3193880800000000000000
+      internalID: -8630845292907820995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_12
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 541
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd9d68d9a99922e0800000000000000
+      internalID: -2150018392333115961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_13
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 539
+        width: 96
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a43420bc9121300800000000000000
+      internalID: 221267691401595399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_14
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 537
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b199e415f0e0ed80800000000000000
+      internalID: -8223325576356064847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_15
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 501
+        width: 62
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ba3f44cb9eabe60800000000000000
+      internalID: 7978946684660198291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_16
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 552
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86433a8f3e2df580800000000000000
+      internalID: -8791820047120906609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_17
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 473
+        width: 161
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226d2e74b5234a0f0800000000000000
+      internalID: -1106704240796838366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_18
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 509
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e22d669647f6770800000000000000
+      internalID: 8606225408973745729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_19
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 490
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042de7ff02a106260800000000000000
+      internalID: 7088694542508937792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_20
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 503
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2929d8e7d9483c330800000000000000
+      internalID: 3729970728360841874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_21
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 492
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad35087eb2216cf30800000000000000
+      internalID: 4595380449555010522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_22
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 492
+        width: 55
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291f39cfa3aced270800000000000000
+      internalID: 8277275519848018322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_23
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 520
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866d1127c7285d680800000000000000
+      internalID: -8730928831586511256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_24
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 509
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2f20fb1b4faf720800000000000000
+      internalID: 2880883955907883725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_25
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 520
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464ebee53e0c19260800000000000000
+      internalID: 7102670170122609764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_26
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 506
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad26497785d91f30800000000000000
+      internalID: 4546900076639169961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_27
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 488
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b66c499e76212220800000000000000
+      internalID: 2459289196700657329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_28
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 471
+        width: 40
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d04356d2075b8a0800000000000000
+      internalID: -6289997964279280290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_29
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 463
+        width: 62
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227330efb56ded510800000000000000
+      internalID: 1575932610218243874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_30
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 471
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173168bb83250c9b0800000000000000
+      internalID: -5061955577546665103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_31
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 452
+        width: 52
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e9a310b6e7121a0800000000000000
+      internalID: -6836043761324483040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_32
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 450
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df136b8356e52b10800000000000000
+      internalID: 1956222859657551833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_33
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 419
+        width: 77
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0168ca64727564fc0800000000000000
+      internalID: -3511023033287670256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_34
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 473
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6889ba35687582010800000000000000
+      internalID: 1164276738116262022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_35
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 459
+        width: 55
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9098a65a7ecc870800000000000000
+      internalID: 8704586877443312049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_36
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 449
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af374bf21b36a7640800000000000000
+      internalID: 5078481142474372090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_37
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 474
+        width: 57
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68a3460e080487b0800000000000000
+      internalID: -5223040811515271059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_38
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 469
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f748595ac8bfc40800000000000000
+      internalID: 5547182008842878810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_39
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 475
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7626a327f295ef0800000000000000
+      internalID: -119011747496302595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 463
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c2466fb0d554470800000000000000
+      internalID: 8378204987752459346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_41
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 460
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2deb44a8e07ce5590800000000000000
+      internalID: -7683485048984256814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_42
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 415
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8965b9a85a40ad50800000000000000
+      internalID: 6746473986465819023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_43
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 459
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddedeb460ce2f8190800000000000000
+      internalID: -7958090612681548067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_44
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 445
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8ea67820e8622b0800000000000000
+      internalID: -5609640144330364687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_45
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 435
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9683c1171b46c6e30800000000000000
+      internalID: 4498080841105946729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_46
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 428
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1df0ea7f9ac2eec0800000000000000
+      internalID: -3539043570849612513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_47
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 65
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2eac26509193f40800000000000000
+      internalID: 5708621513591808748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_48
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 52
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c43710f27d23d20800000000000000
+      internalID: 3256902077430058075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_49
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 67
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d71607c7c6bfafb0800000000000000
+      internalID: -4634284522387138602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_50
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 76
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51329d8663a7a02d0800000000000000
+      internalID: -3311700201871695083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_51
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 82
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61216ebd6526a5680800000000000000
+      internalID: -8765585599527251434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_52
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 74
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff07a7a09b65daec0800000000000000
+      internalID: -3554089178180718337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_53
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 63
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a9b57114ac6b490800000000000000
+      internalID: -7730769329421313520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_54
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 56
+        width: 9
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895b4b9fdefff7e90800000000000000
+      internalID: -7025615496112982632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_55
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 63
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b9524393ad7f010800000000000000
+      internalID: 1222685763077249816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_56
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 52
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3758345a22ec5e30800000000000000
+      internalID: 4493715199638394685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_57
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 63
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f888c0494db249530800000000000000
+      internalID: 3860758972580268175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_58
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 63
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1081f414be70feb0800000000000000
+      internalID: -4688107900182101987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_59
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 67
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee77ed51620660a0800000000000000
+      internalID: -6888815962806059286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_60
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 53
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce199a5fb0e2da70800000000000000
+      internalID: 8850383330199805635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_61
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 56
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed9e6120232c0d70800000000000000
+      internalID: 9010615575368343015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_62
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 65
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eafcc295a61fe37f0800000000000000
+      internalID: -630801458720354386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_63
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 52
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741713f69499f8d50800000000000000
+      internalID: 6741775707874095431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_64
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 58
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5c1e201b4bdc160800000000000000
+      internalID: 7047487664255256051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_65
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 29
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29bccf163e73389f0800000000000000
+      internalID: -467468486575338606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_66
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 41
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828484663962baf40800000000000000
+      internalID: 5740724564531890216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_67
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 39
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc30c188032c2e20800000000000000
+      internalID: 3327072744163523839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_68
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 23
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127daeefab3a00690800000000000000
+      internalID: -7637924944484313311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_69
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 21
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3c46d9133fe2d20800000000000000
+      internalID: 3255806975055020986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_70
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 17
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901656b4030f0fc90800000000000000
+      internalID: -7137941319168204535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_71
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 23
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073d1e51e7edf3660800000000000000
+      internalID: 7367852148515787632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 293
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8a28d85f6b44220800000000000000
+      internalID: 2469299661463267497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_73
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 0
+        width: 45
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa39dc4c536d19a0800000000000000
+      internalID: -6260738658897675521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_74
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 4
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281a051a12769c9f0800000000000000
+      internalID: -447713293808655998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_75
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 0
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56dafe59cc0825310800000000000000
+      internalID: 1392316850988100965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_76
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 0
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba4da4a570049490800000000000000
+      internalID: -7740561354269046085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_77
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 0
+        width: 28
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a32bbde843d6a350800000000000000
+      internalID: 6027737461461558185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_78
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 0
+        width: 55
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be64b3ae934df9cc0800000000000000
+      internalID: -3702007023467280661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Mid_79
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 0
+        width: 262
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30cccd0c31732e020800000000000000
+      internalID: 2369516911929904131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fire_Mid_0: 3304018219738396978
+      Fire_Mid_1: 9179004428827678487
+      Fire_Mid_10: -2234457413579877791
+      Fire_Mid_11: -8630845292907820995
+      Fire_Mid_12: -2150018392333115961
+      Fire_Mid_13: 221267691401595399
+      Fire_Mid_14: -8223325576356064847
+      Fire_Mid_15: 7978946684660198291
+      Fire_Mid_16: -8791820047120906609
+      Fire_Mid_17: -1106704240796838366
+      Fire_Mid_18: 8606225408973745729
+      Fire_Mid_19: 7088694542508937792
+      Fire_Mid_2: -2252101609232062402
+      Fire_Mid_20: 3729970728360841874
+      Fire_Mid_21: 4595380449555010522
+      Fire_Mid_22: 8277275519848018322
+      Fire_Mid_23: -8730928831586511256
+      Fire_Mid_24: 2880883955907883725
+      Fire_Mid_25: 7102670170122609764
+      Fire_Mid_26: 4546900076639169961
+      Fire_Mid_27: 2459289196700657329
+      Fire_Mid_28: -6289997964279280290
+      Fire_Mid_29: 1575932610218243874
+      Fire_Mid_3: -8864000591796467449
+      Fire_Mid_30: -5061955577546665103
+      Fire_Mid_31: -6836043761324483040
+      Fire_Mid_32: 1956222859657551833
+      Fire_Mid_33: -3511023033287670256
+      Fire_Mid_34: 1164276738116262022
+      Fire_Mid_35: 8704586877443312049
+      Fire_Mid_36: 5078481142474372090
+      Fire_Mid_37: -5223040811515271059
+      Fire_Mid_38: 5547182008842878810
+      Fire_Mid_39: -119011747496302595
+      Fire_Mid_4: 7378635581484458960
+      Fire_Mid_40: 8378204987752459346
+      Fire_Mid_41: -7683485048984256814
+      Fire_Mid_42: 6746473986465819023
+      Fire_Mid_43: -7958090612681548067
+      Fire_Mid_44: -5609640144330364687
+      Fire_Mid_45: 4498080841105946729
+      Fire_Mid_46: -3539043570849612513
+      Fire_Mid_47: 5708621513591808748
+      Fire_Mid_48: 3256902077430058075
+      Fire_Mid_49: -4634284522387138602
+      Fire_Mid_5: 1036564494482957765
+      Fire_Mid_50: -3311700201871695083
+      Fire_Mid_51: -8765585599527251434
+      Fire_Mid_52: -3554089178180718337
+      Fire_Mid_53: -7730769329421313520
+      Fire_Mid_54: -7025615496112982632
+      Fire_Mid_55: 1222685763077249816
+      Fire_Mid_56: 4493715199638394685
+      Fire_Mid_57: 3860758972580268175
+      Fire_Mid_58: -4688107900182101987
+      Fire_Mid_59: -6888815962806059286
+      Fire_Mid_6: 2156907510165363188
+      Fire_Mid_60: 8850383330199805635
+      Fire_Mid_61: 9010615575368343015
+      Fire_Mid_62: -630801458720354386
+      Fire_Mid_63: 6741775707874095431
+      Fire_Mid_64: 7047487664255256051
+      Fire_Mid_65: -467468486575338606
+      Fire_Mid_66: 5740724564531890216
+      Fire_Mid_67: 3327072744163523839
+      Fire_Mid_68: -7637924944484313311
+      Fire_Mid_69: 3255806975055020986
+      Fire_Mid_7: 928555996995627105
+      Fire_Mid_70: -7137941319168204535
+      Fire_Mid_71: 7367852148515787632
+      Fire_Mid_72: 2469299661463267497
+      Fire_Mid_73: -6260738658897675521
+      Fire_Mid_74: -447713293808655998
+      Fire_Mid_75: 1392316850988100965
+      Fire_Mid_76: -7740561354269046085
+      Fire_Mid_77: 6027737461461558185
+      Fire_Mid_78: -3702007023467280661
+      Fire_Mid_79: 2369516911929904131
+      Fire_Mid_8: -9221463407127614472
+      Fire_Mid_9: -3869760450696010410
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

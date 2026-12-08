@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: b03bbc49363c9a1458b5ac9090ef0a18
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6097788248890183121
+    second: Water_Mid_T_0
+  - first:
+      213: -392257913853239500
+    second: Water_Mid_T_1
+  - first:
+      213: -6297572643005227949
+    second: Water_Mid_T_2
+  - first:
+      213: 1676725221675549286
+    second: Water_Mid_T_3
+  - first:
+      213: -935406768737655761
+    second: Water_Mid_T_4
+  - first:
+      213: -4204246369743009841
+    second: Water_Mid_T_5
+  - first:
+      213: -3332546023598014193
+    second: Water_Mid_T_6
+  - first:
+      213: -3509015395528869726
+    second: Water_Mid_T_7
+  - first:
+      213: 6114315928108892354
+    second: Water_Mid_T_8
+  - first:
+      213: -7987156247343721495
+    second: Water_Mid_T_9
+  - first:
+      213: -7291384560635083656
+    second: Water_Mid_T_10
+  - first:
+      213: -1802554121590230912
+    second: Water_Mid_T_11
+  - first:
+      213: -8308781847154565077
+    second: Water_Mid_T_12
+  - first:
+      213: -547772943153168184
+    second: Water_Mid_T_13
+  - first:
+      213: -1543299860114485704
+    second: Water_Mid_T_14
+  - first:
+      213: 5860342901600787728
+    second: Water_Mid_T_15
+  - first:
+      213: 8557142287486147503
+    second: Water_Mid_T_16
+  - first:
+      213: -2576704018471444862
+    second: Water_Mid_T_17
+  - first:
+      213: -7614905648519162491
+    second: Water_Mid_T_18
+  - first:
+      213: -6793196542177491914
+    second: Water_Mid_T_19
+  - first:
+      213: -4873212518865844179
+    second: Water_Mid_T_20
+  - first:
+      213: -2072285886013031126
+    second: Water_Mid_T_21
+  - first:
+      213: -618240533651273274
+    second: Water_Mid_T_22
+  - first:
+      213: -915356265807052223
+    second: Water_Mid_T_23
+  - first:
+      213: -254323798507557377
+    second: Water_Mid_T_24
+  - first:
+      213: 6703653218588905230
+    second: Water_Mid_T_25
+  - first:
+      213: -230812472066239497
+    second: Water_Mid_T_26
+  - first:
+      213: 5931965446883183810
+    second: Water_Mid_T_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Water_Mid_T_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 0
+        width: 1010
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22795525ed406ba0800000000000000
+      internalID: -6097788248890183121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_1
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 560
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f1170718b6e8af0800000000000000
+      internalID: -392257913853239500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_2
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 569
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c94721c078a98a0800000000000000
+      internalID: -6297572643005227949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_3
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 565
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662c8e794bce44710800000000000000
+      internalID: 1676725221675549286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_4
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 550
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2465e4ff74c403f0800000000000000
+      internalID: -935406768737655761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_5
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 558
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc70e37a33487a5c0800000000000000
+      internalID: -4204246369743009841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_6
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 568
+        width: 53
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01ccc15c0b60c1d0800000000000000
+      internalID: -3332546023598014193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_7
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 570
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8ff1ed6197d4fc0800000000000000
+      internalID: -3509015395528869726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_8
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 556
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0817b01f96ad450800000000000000
+      internalID: 6114315928108892354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_9
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 543
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e31987f5bbe72190800000000000000
+      internalID: -7987156247343721495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_10
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 550
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874049e9f5ccfca90800000000000000
+      internalID: -7291384560635083656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_11
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 554
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080b236a39a0cf6e0800000000000000
+      internalID: -1802554121590230912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_12
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 552
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20632c8ee641bc80800000000000000
+      internalID: -8308781847154565077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_13
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 542
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c009c1196be568f0800000000000000
+      internalID: -547772943153168184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_14
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 554
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e47f734f8159ae0800000000000000
+      internalID: -1543299860114485704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_15
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 554
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d95efc1de145150800000000000000
+      internalID: 5860342901600787728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_16
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 543
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabd512a29311c670800000000000000
+      internalID: 8557142287486147503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_17
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 537
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e10bfd855bd3cd0800000000000000
+      internalID: -2576704018471444862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_18
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 541
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58556ed78ab625690800000000000000
+      internalID: -7614905648519162491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_19
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 492
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634491e9cb7b9b1a0800000000000000
+      internalID: -6793196542177491914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_20
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 491
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28c302980fde5cb0800000000000000
+      internalID: -4873212518865844179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_21
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 471
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d332357f2cd33e0800000000000000
+      internalID: -2072285886013031126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_22
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 471
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9c7fd92819b67f0800000000000000
+      internalID: -618240533651273274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_23
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 475
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14284a573500c43f0800000000000000
+      internalID: -915356265807052223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_24
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 468
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd670c4ad5787cf0800000000000000
+      internalID: -254323798507557377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_25
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 467
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f4567b519280d50800000000000000
+      internalID: 6703653218588905230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_26
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 61
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f313c0974dfbccf0800000000000000
+      internalID: -230812472066239497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Mid_T_27
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 4
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc0d512523925250800000000000000
+      internalID: 5931965446883183810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Water_Mid_T_0: -6097788248890183121
+      Water_Mid_T_1: -392257913853239500
+      Water_Mid_T_10: -7291384560635083656
+      Water_Mid_T_11: -1802554121590230912
+      Water_Mid_T_12: -8308781847154565077
+      Water_Mid_T_13: -547772943153168184
+      Water_Mid_T_14: -1543299860114485704
+      Water_Mid_T_15: 5860342901600787728
+      Water_Mid_T_16: 8557142287486147503
+      Water_Mid_T_17: -2576704018471444862
+      Water_Mid_T_18: -7614905648519162491
+      Water_Mid_T_19: -6793196542177491914
+      Water_Mid_T_2: -6297572643005227949
+      Water_Mid_T_20: -4873212518865844179
+      Water_Mid_T_21: -2072285886013031126
+      Water_Mid_T_22: -618240533651273274
+      Water_Mid_T_23: -915356265807052223
+      Water_Mid_T_24: -254323798507557377
+      Water_Mid_T_25: 6703653218588905230
+      Water_Mid_T_26: -230812472066239497
+      Water_Mid_T_27: 5931965446883183810
+      Water_Mid_T_3: 1676725221675549286
+      Water_Mid_T_4: -935406768737655761
+      Water_Mid_T_5: -4204246369743009841
+      Water_Mid_T_6: -3332546023598014193
+      Water_Mid_T_7: -3509015395528869726
+      Water_Mid_T_8: 6114315928108892354
+      Water_Mid_T_9: -7987156247343721495
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

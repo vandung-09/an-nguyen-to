@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: 22f31c2d8aceefa46b13093187da85c0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1386749702720525100
+    second: Fire_Near_T_0
+  - first:
+      213: -7968913900934318230
+    second: Fire_Near_T_1
+  - first:
+      213: 6169778334206934014
+    second: Fire_Near_T_2
+  - first:
+      213: -8067016349336945442
+    second: Fire_Near_T_3
+  - first:
+      213: -7471729973174427408
+    second: Fire_Near_T_4
+  - first:
+      213: 8373382483058104930
+    second: Fire_Near_T_5
+  - first:
+      213: -2167338048304116434
+    second: Fire_Near_T_6
+  - first:
+      213: -9095681584954713870
+    second: Fire_Near_T_7
+  - first:
+      213: -5145936943744246177
+    second: Fire_Near_T_8
+  - first:
+      213: -6677477391281884130
+    second: Fire_Near_T_9
+  - first:
+      213: 5860711109340285212
+    second: Fire_Near_T_10
+  - first:
+      213: -1233544413177122707
+    second: Fire_Near_T_11
+  - first:
+      213: 2785836737166703042
+    second: Fire_Near_T_12
+  - first:
+      213: -4532143141762194728
+    second: Fire_Near_T_13
+  - first:
+      213: -6591524860183706458
+    second: Fire_Near_T_14
+  - first:
+      213: 5138720836290013680
+    second: Fire_Near_T_15
+  - first:
+      213: -111482819157155100
+    second: Fire_Near_T_16
+  - first:
+      213: 5158550902584506430
+    second: Fire_Near_T_17
+  - first:
+      213: -6949247044504064925
+    second: Fire_Near_T_18
+  - first:
+      213: -7012883233489621699
+    second: Fire_Near_T_19
+  - first:
+      213: -199329722208354344
+    second: Fire_Near_T_20
+  - first:
+      213: 6750530105367097526
+    second: Fire_Near_T_21
+  - first:
+      213: -4191900080111369896
+    second: Fire_Near_T_22
+  - first:
+      213: 18981631508104820
+    second: Fire_Near_T_23
+  - first:
+      213: -4792682695148330755
+    second: Fire_Near_T_24
+  - first:
+      213: 4044981391990003288
+    second: Fire_Near_T_25
+  - first:
+      213: 3349386030472511376
+    second: Fire_Near_T_26
+  - first:
+      213: -1470861090259484789
+    second: Fire_Near_T_27
+  - first:
+      213: 3335910278554591081
+    second: Fire_Near_T_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fire_Near_T_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 0
+        width: 368
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23190fd189be3310800000000000000
+      internalID: 1386749702720525100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_1
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 515
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a673329370bb86190800000000000000
+      internalID: -7968913900934318230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_2
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 410
+        width: 76
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb3e41c4b47f9550800000000000000
+      internalID: 6169778334206934014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_3
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 491
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edcb0840f533c0090800000000000000
+      internalID: -8067016349336945442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_4
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 495
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0ac432d251f4890800000000000000
+      internalID: -7471729973174427408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_5
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 544
+        width: 44
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a1827110b343470800000000000000
+      internalID: 8373382483058104930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_6
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 495
+        width: 60
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d05a237811ce1e0800000000000000
+      internalID: -2167338048304116434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_7
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 247
+        width: 178
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f856ba1ac5a5c180800000000000000
+      internalID: -9095681584954713870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_8
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 443
+        width: 52
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e909f2d95f598b0800000000000000
+      internalID: -5145936943744246177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_9
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 0
+        width: 559
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14f0f001b5d453a0800000000000000
+      internalID: -6677477391281884130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_10
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 546
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19c96bd3bd655150800000000000000
+      internalID: 5860711109340285212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_11
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 546
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60f8ed44e191eee0800000000000000
+      internalID: -1233544413177122707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_12
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 478
+        width: 44
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9fd01a0c749a620800000000000000
+      internalID: 2785836737166703042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_13
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 403
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2aa0c23d79a11c0800000000000000
+      internalID: -4532143141762194728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_14
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 412
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4089420133684a0800000000000000
+      internalID: -6591524860183706458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_15
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 424
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9e6fedf57605740800000000000000
+      internalID: 5138720836290013680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_16
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 395
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2249577fee37ef0800000000000000
+      internalID: -111482819157155100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_17
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 397
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38f158f6bad69740800000000000000
+      internalID: 5158550902584506430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_18
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 346
+        width: 43
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ce6e7b1a05f8f90800000000000000
+      internalID: -6949247044504064925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_19
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 222
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3dee80eadb3dae90800000000000000
+      internalID: -7012883233489621699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_20
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 210
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dff79a7ca6db3df0800000000000000
+      internalID: -199329722208354344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_21
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 175
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b07cff6d53bead50800000000000000
+      internalID: 6750530105367097526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_22
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 85
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851c707361163d5c0800000000000000
+      internalID: -4191900080111369896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_23
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 109
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4764c4b71bf634000800000000000000
+      internalID: 18981631508104820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_24
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 93
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0a5824b78fc7db0800000000000000
+      internalID: -4792682695148330755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_25
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 46
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85611a01529a22830800000000000000
+      internalID: 4044981391990003288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_26
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 0
+        width: 82
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f38f159d86b7e20800000000000000
+      internalID: 3349386030472511376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_27
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 35
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fb321a1a3769be0800000000000000
+      internalID: -1470861090259484789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Near_T_28
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 48
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f12d359b88b4e20800000000000000
+      internalID: 3335910278554591081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fire_Near_T_0: 1386749702720525100
+      Fire_Near_T_1: -7968913900934318230
+      Fire_Near_T_10: 5860711109340285212
+      Fire_Near_T_11: -1233544413177122707
+      Fire_Near_T_12: 2785836737166703042
+      Fire_Near_T_13: -4532143141762194728
+      Fire_Near_T_14: -6591524860183706458
+      Fire_Near_T_15: 5138720836290013680
+      Fire_Near_T_16: -111482819157155100
+      Fire_Near_T_17: 5158550902584506430
+      Fire_Near_T_18: -6949247044504064925
+      Fire_Near_T_19: -7012883233489621699
+      Fire_Near_T_2: 6169778334206934014
+      Fire_Near_T_20: -199329722208354344
+      Fire_Near_T_21: 6750530105367097526
+      Fire_Near_T_22: -4191900080111369896
+      Fire_Near_T_23: 18981631508104820
+      Fire_Near_T_24: -4792682695148330755
+      Fire_Near_T_25: 4044981391990003288
+      Fire_Near_T_26: 3349386030472511376
+      Fire_Near_T_27: -1470861090259484789
+      Fire_Near_T_28: 3335910278554591081
+      Fire_Near_T_3: -8067016349336945442
+      Fire_Near_T_4: -7471729973174427408
+      Fire_Near_T_5: 8373382483058104930
+      Fire_Near_T_6: -2167338048304116434
+      Fire_Near_T_7: -9095681584954713870
+      Fire_Near_T_8: -5145936943744246177
+      Fire_Near_T_9: -6677477391281884130
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

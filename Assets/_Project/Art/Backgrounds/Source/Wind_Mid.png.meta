@@ -1,0 +1,1664 @@
+fileFormatVersion: 2
+guid: 0a8b234e90c67aa4c9c85d036cba8243
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 347734733683762165
+    second: Wind_Mid_0
+  - first:
+      213: 3015040019774683542
+    second: Wind_Mid_1
+  - first:
+      213: 9018427278759467247
+    second: Wind_Mid_2
+  - first:
+      213: 7691529867246899036
+    second: Wind_Mid_3
+  - first:
+      213: 8987814097815486425
+    second: Wind_Mid_4
+  - first:
+      213: -888456725083231137
+    second: Wind_Mid_5
+  - first:
+      213: -6690645939614728710
+    second: Wind_Mid_6
+  - first:
+      213: 7109246983518875249
+    second: Wind_Mid_7
+  - first:
+      213: 349716718670720291
+    second: Wind_Mid_8
+  - first:
+      213: -4187060057937573213
+    second: Wind_Mid_9
+  - first:
+      213: 8896853176202017997
+    second: Wind_Mid_10
+  - first:
+      213: 7275967988029195608
+    second: Wind_Mid_11
+  - first:
+      213: -6747922843267205554
+    second: Wind_Mid_12
+  - first:
+      213: -8309015481641975978
+    second: Wind_Mid_13
+  - first:
+      213: 6687687790644615225
+    second: Wind_Mid_14
+  - first:
+      213: -1126305565675755891
+    second: Wind_Mid_15
+  - first:
+      213: 6846101247230903634
+    second: Wind_Mid_16
+  - first:
+      213: -7270484753177539805
+    second: Wind_Mid_17
+  - first:
+      213: 7875974145136472144
+    second: Wind_Mid_18
+  - first:
+      213: 6367832418674541171
+    second: Wind_Mid_19
+  - first:
+      213: -4552443274778887449
+    second: Wind_Mid_20
+  - first:
+      213: 2890963654359820024
+    second: Wind_Mid_21
+  - first:
+      213: -16654367516827465
+    second: Wind_Mid_22
+  - first:
+      213: 3679773622650604199
+    second: Wind_Mid_23
+  - first:
+      213: 6584453689890674075
+    second: Wind_Mid_24
+  - first:
+      213: -5814572720005442041
+    second: Wind_Mid_25
+  - first:
+      213: 406591789008066133
+    second: Wind_Mid_26
+  - first:
+      213: 7465209843393412751
+    second: Wind_Mid_27
+  - first:
+      213: 3921232107674309752
+    second: Wind_Mid_28
+  - first:
+      213: 3645201670406516286
+    second: Wind_Mid_29
+  - first:
+      213: -1311516449086708318
+    second: Wind_Mid_30
+  - first:
+      213: 4916961743653762886
+    second: Wind_Mid_31
+  - first:
+      213: 1079494936577509192
+    second: Wind_Mid_32
+  - first:
+      213: 2243731743895382044
+    second: Wind_Mid_33
+  - first:
+      213: -4670752363609718819
+    second: Wind_Mid_34
+  - first:
+      213: -7762368239190964913
+    second: Wind_Mid_35
+  - first:
+      213: 3481554456043336570
+    second: Wind_Mid_36
+  - first:
+      213: -7751566381097291067
+    second: Wind_Mid_37
+  - first:
+      213: 2029025191689762108
+    second: Wind_Mid_38
+  - first:
+      213: 7434159557139547151
+    second: Wind_Mid_39
+  - first:
+      213: 2454907183355474918
+    second: Wind_Mid_40
+  - first:
+      213: 4451949342263918153
+    second: Wind_Mid_41
+  - first:
+      213: 9077909367664703547
+    second: Wind_Mid_42
+  - first:
+      213: 5476289169254780085
+    second: Wind_Mid_43
+  - first:
+      213: -7797969621892377701
+    second: Wind_Mid_44
+  - first:
+      213: 5162033903991095020
+    second: Wind_Mid_45
+  - first:
+      213: -944952263391992245
+    second: Wind_Mid_46
+  - first:
+      213: 4621302788853401842
+    second: Wind_Mid_47
+  - first:
+      213: 2443868754315620551
+    second: Wind_Mid_48
+  - first:
+      213: -6215703426116736163
+    second: Wind_Mid_49
+  - first:
+      213: -2970344846309114866
+    second: Wind_Mid_50
+  - first:
+      213: -2827752742640373180
+    second: Wind_Mid_51
+  - first:
+      213: -3973532178523062850
+    second: Wind_Mid_52
+  - first:
+      213: -2644076043055395669
+    second: Wind_Mid_53
+  - first:
+      213: 6945846514035156835
+    second: Wind_Mid_54
+  - first:
+      213: 387356474234284352
+    second: Wind_Mid_55
+  - first:
+      213: -3515597366012336194
+    second: Wind_Mid_56
+  - first:
+      213: 5234537378339036718
+    second: Wind_Mid_57
+  - first:
+      213: 6247006526401897097
+    second: Wind_Mid_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wind_Mid_0
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 486
+        width: 134
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3294dd5e663d400800000000000000
+      internalID: 347734733683762165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_1
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 486
+        width: 77
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699b1427ce297d920800000000000000
+      internalID: 3015040019774683542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_2
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 486
+        width: 75
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8962f04d3e72d70800000000000000
+      internalID: 9018427278759467247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_3
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 490
+        width: 108
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f0f8ca9adcdba60800000000000000
+      internalID: 7691529867246899036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_4
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 556
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df3a8f6d412bbc70800000000000000
+      internalID: 8987814097815486425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_5
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 487
+        width: 88
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c6b17d0519ba3f0800000000000000
+      internalID: -888456725083231137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_6
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 552
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afdba5b67fc0623a0800000000000000
+      internalID: -6690645939614728710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_7
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 560
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ee821177e19a260800000000000000
+      internalID: 7109246983518875249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 501
+        width: 80
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d2264b0817ad400800000000000000
+      internalID: 349716718670720291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_9
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 518
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa8761bf0394e5c0800000000000000
+      internalID: -4187060057937573213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_10
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 537
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dccb35283d8f77b70800000000000000
+      internalID: 8896853176202017997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_11
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 463
+        width: 105
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855089bd55e69f460800000000000000
+      internalID: 7275967988029195608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_12
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 537
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4670531def8a52a0800000000000000
+      internalID: -6747922843267205554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_13
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 528
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f3287417270bc80800000000000000
+      internalID: -8309015481641975978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_14
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 468
+        width: 53
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938d61adc907fcc50800000000000000
+      internalID: 6687687790644615225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_15
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 490
+        width: 22
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86e9513e0f8e50f0800000000000000
+      internalID: -1126305565675755891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_16
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 501
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2558e89efcc320f50800000000000000
+      internalID: 6846101247230903634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_17
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 499
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b85fd33ac0a1b90800000000000000
+      internalID: -7270484753177539805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_18
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 518
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050350d91c41d4d60800000000000000
+      internalID: 7875974145136472144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_19
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 501
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3720058b8d51f5850800000000000000
+      internalID: 6367832418674541171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_20
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 509
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea30b226f872d0c0800000000000000
+      internalID: -4552443274778887449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_21
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 492
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6aeac6024ce1820800000000000000
+      internalID: 2890963654359820024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_22
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 499
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b06334e0f4d4cff0800000000000000
+      internalID: -16654367516827465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 495
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa01ff0d9e211330800000000000000
+      internalID: 3679773622650604199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_24
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 467
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9591f9bebda06b50800000000000000
+      internalID: 6584453689890674075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_25
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 482
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70616670bec7e4fa0800000000000000
+      internalID: -5814572720005442041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_26
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 465
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5569a60f31184a500800000000000000
+      internalID: 406591789008066133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_27
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 475
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8eb639dcc0c99760800000000000000
+      internalID: 7465209843393412751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_28
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 486
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87498cb83d30b6630800000000000000
+      internalID: 3921232107674309752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_29
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 477
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ead3b2b9b569230800000000000000
+      internalID: 3645201670406516286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_30
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 482
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5ea1ffcbe8ccde0800000000000000
+      internalID: -1311516449086708318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_31
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 492
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647faa897ae8c3440800000000000000
+      internalID: 4916961743653762886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_32
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 486
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8470987ece22bfe00800000000000000
+      internalID: 1079494936577509192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_33
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 482
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18e62e1226532f10800000000000000
+      internalID: 2243731743895382044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_34
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 467
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddff935d8772e2fb0800000000000000
+      internalID: -4670752363609718819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_35
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 480
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f458f379637864490800000000000000
+      internalID: -7762368239190964913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_36
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 473
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7334aae457f05030800000000000000
+      internalID: 3481554456043336570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_37
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 467
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2f5d92277ec6490800000000000000
+      internalID: -7751566381097291067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_38
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 467
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35bcfe59ab882c10800000000000000
+      internalID: 2029025191689762108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_39
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 41
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04c0e6bab07b2760800000000000000
+      internalID: 7434159557139547151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_40
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 52
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3357c9315911220800000000000000
+      internalID: 2454907183355474918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_41
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 48
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ebcafd65088cd30800000000000000
+      internalID: 4451949342263918153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_42
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 50
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3878da19763bfd70800000000000000
+      internalID: 9077909367664703547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_43
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 56
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc00cc1cffaffb40800000000000000
+      internalID: 5476289169254780085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_44
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 39
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9351ddb1fb08c390800000000000000
+      internalID: -7797969621892377701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_45
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 41
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee79ed6c7a33a740800000000000000
+      internalID: 5162033903991095020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_46
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 52
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46a1da4cead2e2f0800000000000000
+      internalID: -944952263391992245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_47
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 33
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f80129d66a222040800000000000000
+      internalID: 4621302788853401842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_48
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 17
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0b8a21fad5ae120800000000000000
+      internalID: 2443868754315620551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_49
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 38
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b22298aa26db9a0800000000000000
+      internalID: -6215703426116736163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_50
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 33
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c355f891737c6d0800000000000000
+      internalID: -2970344846309114866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_51
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 26
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442b846dcddc1c8d0800000000000000
+      internalID: -2827752742640373180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_52
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 24
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd7c8b498d2bd8c0800000000000000
+      internalID: -3973532178523062850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_53
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 23
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac009609da5e4bd0800000000000000
+      internalID: -2644076043055395669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_54
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 30
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36763759a9a946060800000000000000
+      internalID: 6945846514035156835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_55
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 30
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049ae2839aa206500800000000000000
+      internalID: 387356474234284352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 436
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7298172d6163fc0800000000000000
+      internalID: -3515597366012336194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_57
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 0
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e17670300d4a840800000000000000
+      internalID: 5234537378339036718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Mid_58
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 0
+        width: 446
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9826bb37653d1b650800000000000000
+      internalID: 6247006526401897097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wind_Mid_0: 347734733683762165
+      Wind_Mid_1: 3015040019774683542
+      Wind_Mid_10: 8896853176202017997
+      Wind_Mid_11: 7275967988029195608
+      Wind_Mid_12: -6747922843267205554
+      Wind_Mid_13: -8309015481641975978
+      Wind_Mid_14: 6687687790644615225
+      Wind_Mid_15: -1126305565675755891
+      Wind_Mid_16: 6846101247230903634
+      Wind_Mid_17: -7270484753177539805
+      Wind_Mid_18: 7875974145136472144
+      Wind_Mid_19: 6367832418674541171
+      Wind_Mid_2: 9018427278759467247
+      Wind_Mid_20: -4552443274778887449
+      Wind_Mid_21: 2890963654359820024
+      Wind_Mid_22: -16654367516827465
+      Wind_Mid_23: 3679773622650604199
+      Wind_Mid_24: 6584453689890674075
+      Wind_Mid_25: -5814572720005442041
+      Wind_Mid_26: 406591789008066133
+      Wind_Mid_27: 7465209843393412751
+      Wind_Mid_28: 3921232107674309752
+      Wind_Mid_29: 3645201670406516286
+      Wind_Mid_3: 7691529867246899036
+      Wind_Mid_30: -1311516449086708318
+      Wind_Mid_31: 4916961743653762886
+      Wind_Mid_32: 1079494936577509192
+      Wind_Mid_33: 2243731743895382044
+      Wind_Mid_34: -4670752363609718819
+      Wind_Mid_35: -7762368239190964913
+      Wind_Mid_36: 3481554456043336570
+      Wind_Mid_37: -7751566381097291067
+      Wind_Mid_38: 2029025191689762108
+      Wind_Mid_39: 7434159557139547151
+      Wind_Mid_4: 8987814097815486425
+      Wind_Mid_40: 2454907183355474918
+      Wind_Mid_41: 4451949342263918153
+      Wind_Mid_42: 9077909367664703547
+      Wind_Mid_43: 5476289169254780085
+      Wind_Mid_44: -7797969621892377701
+      Wind_Mid_45: 5162033903991095020
+      Wind_Mid_46: -944952263391992245
+      Wind_Mid_47: 4621302788853401842
+      Wind_Mid_48: 2443868754315620551
+      Wind_Mid_49: -6215703426116736163
+      Wind_Mid_5: -888456725083231137
+      Wind_Mid_50: -2970344846309114866
+      Wind_Mid_51: -2827752742640373180
+      Wind_Mid_52: -3973532178523062850
+      Wind_Mid_53: -2644076043055395669
+      Wind_Mid_54: 6945846514035156835
+      Wind_Mid_55: 387356474234284352
+      Wind_Mid_56: -3515597366012336194
+      Wind_Mid_57: 5234537378339036718
+      Wind_Mid_58: 6247006526401897097
+      Wind_Mid_6: -6690645939614728710
+      Wind_Mid_7: 7109246983518875249
+      Wind_Mid_8: 349716718670720291
+      Wind_Mid_9: -4187060057937573213
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

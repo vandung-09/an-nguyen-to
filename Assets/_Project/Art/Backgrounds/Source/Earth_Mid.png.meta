@@ -1,0 +1,1638 @@
+fileFormatVersion: 2
+guid: 42f8ba59edb644d4ca8c40a4f566354d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -541631635677197369
+    second: Earth_Mid_0
+  - first:
+      213: 7599194776873597900
+    second: Earth_Mid_1
+  - first:
+      213: 6827408647710593853
+    second: Earth_Mid_2
+  - first:
+      213: -6380588721015877062
+    second: Earth_Mid_3
+  - first:
+      213: 3663469140086741585
+    second: Earth_Mid_4
+  - first:
+      213: -7074818596362196240
+    second: Earth_Mid_5
+  - first:
+      213: 3657222953767859170
+    second: Earth_Mid_6
+  - first:
+      213: 3908051704791215212
+    second: Earth_Mid_7
+  - first:
+      213: 2335237539996739129
+    second: Earth_Mid_8
+  - first:
+      213: -4769342180312336648
+    second: Earth_Mid_9
+  - first:
+      213: -2498800965767203002
+    second: Earth_Mid_10
+  - first:
+      213: -5453645507695128343
+    second: Earth_Mid_11
+  - first:
+      213: -6448779083003344789
+    second: Earth_Mid_12
+  - first:
+      213: -8684351778387137506
+    second: Earth_Mid_13
+  - first:
+      213: 4900462018712969060
+    second: Earth_Mid_14
+  - first:
+      213: 914702056318808018
+    second: Earth_Mid_15
+  - first:
+      213: -2997332034726636298
+    second: Earth_Mid_16
+  - first:
+      213: 6747416649548508835
+    second: Earth_Mid_17
+  - first:
+      213: -4535503505676731590
+    second: Earth_Mid_18
+  - first:
+      213: -3892864480058862217
+    second: Earth_Mid_19
+  - first:
+      213: -6369604906399678418
+    second: Earth_Mid_20
+  - first:
+      213: -1738554623629444933
+    second: Earth_Mid_21
+  - first:
+      213: 8203791956110516681
+    second: Earth_Mid_22
+  - first:
+      213: 7199480747697005406
+    second: Earth_Mid_23
+  - first:
+      213: 1320592874293262170
+    second: Earth_Mid_24
+  - first:
+      213: -8599337716537979176
+    second: Earth_Mid_25
+  - first:
+      213: -6835463459244106276
+    second: Earth_Mid_26
+  - first:
+      213: 8694133788862728252
+    second: Earth_Mid_27
+  - first:
+      213: -1659298477110708294
+    second: Earth_Mid_28
+  - first:
+      213: -1319462099691065828
+    second: Earth_Mid_29
+  - first:
+      213: 4757248538476482617
+    second: Earth_Mid_30
+  - first:
+      213: 8916653232945968708
+    second: Earth_Mid_31
+  - first:
+      213: -8592589498155301282
+    second: Earth_Mid_32
+  - first:
+      213: -1012328140977121762
+    second: Earth_Mid_33
+  - first:
+      213: 6302835881471219483
+    second: Earth_Mid_34
+  - first:
+      213: 5400259768755115101
+    second: Earth_Mid_35
+  - first:
+      213: -2716223782027654747
+    second: Earth_Mid_36
+  - first:
+      213: -102527018845960346
+    second: Earth_Mid_37
+  - first:
+      213: 5547991873622480861
+    second: Earth_Mid_38
+  - first:
+      213: 2265689325344636511
+    second: Earth_Mid_39
+  - first:
+      213: 5399496523639446990
+    second: Earth_Mid_40
+  - first:
+      213: -1866033423746742098
+    second: Earth_Mid_41
+  - first:
+      213: -4931938527085977555
+    second: Earth_Mid_42
+  - first:
+      213: -3750120161744927332
+    second: Earth_Mid_43
+  - first:
+      213: -7385250916920955479
+    second: Earth_Mid_44
+  - first:
+      213: 4716781199462251329
+    second: Earth_Mid_45
+  - first:
+      213: 6401108360376528520
+    second: Earth_Mid_46
+  - first:
+      213: 7313005369101987258
+    second: Earth_Mid_47
+  - first:
+      213: 8435671601226868467
+    second: Earth_Mid_48
+  - first:
+      213: 4976360172656105033
+    second: Earth_Mid_49
+  - first:
+      213: 5744254895822200918
+    second: Earth_Mid_50
+  - first:
+      213: -3150434841179394450
+    second: Earth_Mid_51
+  - first:
+      213: 6711983559061228785
+    second: Earth_Mid_52
+  - first:
+      213: -2854165967745064649
+    second: Earth_Mid_53
+  - first:
+      213: -2271713052814782333
+    second: Earth_Mid_54
+  - first:
+      213: -8908804987701629827
+    second: Earth_Mid_55
+  - first:
+      213: 4879244505381137447
+    second: Earth_Mid_56
+  - first:
+      213: -3602640391370040697
+    second: Earth_Mid_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Earth_Mid_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 569
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cbc854a5ecbb78f0800000000000000
+      internalID: -541631635677197369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_1
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 564
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbfd862363c57960800000000000000
+      internalID: 7599194776873597900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 568
+        width: 31
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33583fedf3dfbe50800000000000000
+      internalID: 6827408647710593853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_3
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 473
+        width: 66
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a321cf13d589377a0800000000000000
+      internalID: -6380588721015877062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_4
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 486
+        width: 225
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ad974e5c147d230800000000000000
+      internalID: 3663469140086741585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_5
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 471
+        width: 140
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fae08978f131dd90800000000000000
+      internalID: -7074818596362196240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_6
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 568
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3fcbf46e011c230800000000000000
+      internalID: 3657222953767859170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_7
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 520
+        width: 112
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ca0fbd1503c3630800000000000000
+      internalID: 3908051704791215212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_8
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 509
+        width: 170
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936a9a58b2e686020800000000000000
+      internalID: 2335237539996739129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_9
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 564
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6323a5e84efcdb0800000000000000
+      internalID: -4769342180312336648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_10
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 552
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647fa07c2c9725dd0800000000000000
+      internalID: -2498800965767203002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_11
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 503
+        width: 106
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e05dee2e42c054b0800000000000000
+      internalID: -5453645507695128343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_12
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 539
+        width: 47
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68cd9257955186a0800000000000000
+      internalID: -6448779083003344789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_13
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 522
+        width: 51
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ce3b8b11cfa7780800000000000000
+      internalID: -8684351778387137506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_14
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 555
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f1ea40e30f10440800000000000000
+      internalID: 4900462018712969060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_15
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 513
+        width: 30
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dfa3368caca1bc00800000000000000
+      internalID: 914702056318808018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_16
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 552
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4583c15665766d0800000000000000
+      internalID: -2997332034726636298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_17
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 518
+        width: 35
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae25e381b3a3ad50800000000000000
+      internalID: 6747416649548508835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_18
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 540
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b799a7797ae01c0800000000000000
+      internalID: -4535503505676731590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_19
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 509
+        width: 62
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7751b537164c9f9c0800000000000000
+      internalID: -3892864480058862217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_20
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 539
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e204672d51e9a97a0800000000000000
+      internalID: -6369604906399678418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_21
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 503
+        width: 57
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb834f3f7c96fd7e0800000000000000
+      internalID: -1738554623629444933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_22
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 511
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1ac2b8159b9d170800000000000000
+      internalID: 8203791956110516681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_23
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 518
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e536eb57891b9e360800000000000000
+      internalID: 7199480747697005406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_24
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 522
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57792de830b35210800000000000000
+      internalID: 1320592874293262170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_25
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 526
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de822678e309a880800000000000000
+      internalID: -8599337716537979176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_26
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 511
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd979c133e8321a0800000000000000
+      internalID: -6835463459244106276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_27
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 472
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3842e21e94c7a870800000000000000
+      internalID: 8694133788862728252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_28
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 494
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7387f83dcf8f8e0800000000000000
+      internalID: -1659298477110708294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_29
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 490
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ea25d063450bde0800000000000000
+      internalID: -1319462099691065828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_30
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 484
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930132c3754250240800000000000000
+      internalID: 4757248538476482617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_31
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 484
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44635177fd05ebb70800000000000000
+      internalID: 8916653232945968708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_32
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 469
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5683bd706df0c880800000000000000
+      internalID: -8592589498155301282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_33
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 469
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e165de85bec73f1f0800000000000000
+      internalID: -1012328140977121762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_34
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 476
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b179da027db287750800000000000000
+      internalID: 6302835881471219483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_35
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 455
+        width: 11
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d545b7bd5a391fa40800000000000000
+      internalID: 5400259768755115101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_36
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 450
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a906c58cd80e4ad0800000000000000
+      internalID: -2716223782027654747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_37
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 467
+        width: 45
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6678ec53830c39ef0800000000000000
+      internalID: -102527018845960346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 473
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7950ce63d6efc40800000000000000
+      internalID: 5547991873622480861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_39
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 450
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ebf80ff68517f10800000000000000
+      internalID: 2265689325344636511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_40
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 460
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd5c710b7ddeea40800000000000000
+      internalID: 5399496523639446990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_41
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 447
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8c19edc748a16e0800000000000000
+      internalID: -1866033423746742098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_42
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 452
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d202af64a0c3e8bb0800000000000000
+      internalID: -4931938527085977555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_43
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 441
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95c926f495e4fbc0800000000000000
+      internalID: -3750120161744927332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_44
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 443
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad6cc77b61528990800000000000000
+      internalID: -7385250916920955479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_45
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 54
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b3035a28f557140800000000000000
+      internalID: 4716781199462251329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_46
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 38
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ea605a32e45d850800000000000000
+      internalID: 6401108360376528520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_47
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 19
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd29d123a30d7560800000000000000
+      internalID: 7313005369101987258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_48
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 7
+        width: 53
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f66af090a6811570800000000000000
+      internalID: 8435671601226868467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_49
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 21
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946919d06359f0540800000000000000
+      internalID: 4976360172656105033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_50
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 41
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650e7c4b461b7bf40800000000000000
+      internalID: 5744254895822200918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_51
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 13
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6eec7324386744d0800000000000000
+      internalID: -3150434841179394450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_52
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 21
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc4b104c71c52d50800000000000000
+      internalID: 6711983559061228785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_53
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 28
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731eb82ac27f368d0800000000000000
+      internalID: -2854165967745064649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_54
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 17
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3805b57b3014970e0800000000000000
+      internalID: -2271713052814782333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_55
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 23
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ce0d680119d5480800000000000000
+      internalID: -8908804987701629827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_56
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 23
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ce48bb60f86b340800000000000000
+      internalID: 4879244505381137447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Mid_57
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 9
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a1ae2d6a9d00ec0800000000000000
+      internalID: -3602640391370040697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Earth_Mid_0: -541631635677197369
+      Earth_Mid_1: 7599194776873597900
+      Earth_Mid_10: -2498800965767203002
+      Earth_Mid_11: -5453645507695128343
+      Earth_Mid_12: -6448779083003344789
+      Earth_Mid_13: -8684351778387137506
+      Earth_Mid_14: 4900462018712969060
+      Earth_Mid_15: 914702056318808018
+      Earth_Mid_16: -2997332034726636298
+      Earth_Mid_17: 6747416649548508835
+      Earth_Mid_18: -4535503505676731590
+      Earth_Mid_19: -3892864480058862217
+      Earth_Mid_2: 6827408647710593853
+      Earth_Mid_20: -6369604906399678418
+      Earth_Mid_21: -1738554623629444933
+      Earth_Mid_22: 8203791956110516681
+      Earth_Mid_23: 7199480747697005406
+      Earth_Mid_24: 1320592874293262170
+      Earth_Mid_25: -8599337716537979176
+      Earth_Mid_26: -6835463459244106276
+      Earth_Mid_27: 8694133788862728252
+      Earth_Mid_28: -1659298477110708294
+      Earth_Mid_29: -1319462099691065828
+      Earth_Mid_3: -6380588721015877062
+      Earth_Mid_30: 4757248538476482617
+      Earth_Mid_31: 8916653232945968708
+      Earth_Mid_32: -8592589498155301282
+      Earth_Mid_33: -1012328140977121762
+      Earth_Mid_34: 6302835881471219483
+      Earth_Mid_35: 5400259768755115101
+      Earth_Mid_36: -2716223782027654747
+      Earth_Mid_37: -102527018845960346
+      Earth_Mid_38: 5547991873622480861
+      Earth_Mid_39: 2265689325344636511
+      Earth_Mid_4: 3663469140086741585
+      Earth_Mid_40: 5399496523639446990
+      Earth_Mid_41: -1866033423746742098
+      Earth_Mid_42: -4931938527085977555
+      Earth_Mid_43: -3750120161744927332
+      Earth_Mid_44: -7385250916920955479
+      Earth_Mid_45: 4716781199462251329
+      Earth_Mid_46: 6401108360376528520
+      Earth_Mid_47: 7313005369101987258
+      Earth_Mid_48: 8435671601226868467
+      Earth_Mid_49: 4976360172656105033
+      Earth_Mid_5: -7074818596362196240
+      Earth_Mid_50: 5744254895822200918
+      Earth_Mid_51: -3150434841179394450
+      Earth_Mid_52: 6711983559061228785
+      Earth_Mid_53: -2854165967745064649
+      Earth_Mid_54: -2271713052814782333
+      Earth_Mid_55: -8908804987701629827
+      Earth_Mid_56: 4879244505381137447
+      Earth_Mid_57: -3602640391370040697
+      Earth_Mid_6: 3657222953767859170
+      Earth_Mid_7: 3908051704791215212
+      Earth_Mid_8: 2335237539996739129
+      Earth_Mid_9: -4769342180312336648
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

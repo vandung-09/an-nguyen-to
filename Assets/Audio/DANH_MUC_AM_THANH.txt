@@ -1,0 +1,128 @@
+﻿DANH MỤC ÂM THANH (Assets/Audio) — tên file = tác dụng trong game.
+
+NhacNen/
+  Nhac_CuaHang.wav
+  Nhac_DanhBoss.wav
+  Nhac_HangDong.wav
+  Nhac_KhuRung.wav
+  Nhac_Menu.wav
+  Nhac_PhongNghi.wav
+
+NhacNgan/
+  NhacNgan_ChienThang.wav
+  NhacNgan_NhatAn.wav
+  NhacNgan_NhatChiaKhoa.wav
+
+Player/DiChuyen/
+  NhanVat_Boi_1.wav
+  NhanVat_Boi_2.wav
+  NhanVat_DichChuyen.wav
+  NhanVat_Lan.wav
+  NhanVat_Nhay.wav
+  NhanVat_NhayTrenKhong.wav
+  NhanVat_RoiXuongNuoc.wav
+  NhanVat_TiepDat_1.wav
+  NhanVat_TiepDat_2.wav
+
+Player/ChienDau/
+  Danh_BomNo_1.wav
+  Danh_BomNo_2.wav
+  Danh_BomNuocNo.wav
+  Danh_ChemNhat1_a.wav
+  Danh_ChemNhat1_b.wav
+  Danh_ChemNhat2_a.wav
+  Danh_ChemNhat2_b.wav
+  Danh_ChemNhat3.wav
+  Danh_NemBom.wav
+  Danh_TrungDon_1.wav
+  Danh_TrungDon_2.wav
+
+Player/TrangThai/
+  NhanVat_BiThuong.wav
+  NhanVat_GucNga.wav
+  NhanVat_UongThuoc.wav
+
+Boss/Man1_ThuHoNuoc/
+  Boss1_Ban.wav
+  Boss1_BaoTruocDon.wav
+  Boss1_DapDat.wav
+  Boss1_Gam.wav
+  Boss1_GucNga.wav
+
+Boss/Man2_ThuHoDat/
+  Boss2_Ban.wav
+  Boss2_BaoTruocDon.wav
+  Boss2_DapDat.wav
+  Boss2_Gam.wav
+  Boss2_GucNga.wav
+
+Boss/Man3_ThuHoGio/
+  Boss3_Ban.wav
+  Boss3_BaoTruocDon.wav
+  Boss3_DapDat.wav
+  Boss3_Gam.wav
+  Boss3_GucNga.wav
+
+Boss/Man4_ThuHoLua/
+  Boss4_Ban.wav
+  Boss4_BaoTruocDon.wav
+  Boss4_DapDat.wav
+  Boss4_Gam.wav
+  Boss4_GucNga.wav
+
+Boss/Man5_CayNguon/
+  Boss5_Ban.wav
+  Boss5_BaoTruocDon.wav
+  Boss5_DapDat.wav
+  Boss5_Gam.wav
+  Boss5_GucNga.wav
+
+Quai/
+  Quai_Chet.wav
+  Quai_GoblinSapDanh.wav
+
+Bay/
+  Bay_Chuy.wav
+  Bay_CotPhun_BaoTruoc.wav
+  Bay_CotPhun_Phun.wav
+  Bay_Gai.wav
+  Bay_KhoiNghien_BaoTruoc.wav
+  Bay_KhoiNghien_Nen.wav
+  Bay_SungNuoc_Set.wav
+  Bay_ThachNhu_Nut.wav
+  Bay_ThachNhu_Vo.wav
+
+CoQuan/
+  CoQuan_CanGat.wav
+  CoQuan_ChuongNghi.wav
+  CoQuan_CongSong.wav
+  CoQuan_KhoiDaNang.wav
+  CoQuan_MoCua.wav
+  CoQuan_SanSut_Rung.wav
+  CoQuan_SanSut_Sap.wav
+
+VatPham/
+  VatPham_ChiaKhoa.wav
+  VatPham_MoRuong.wav
+  VatPham_NhatThuoc.wav
+  VatPham_NhatXu.wav
+  VatPham_VoBinh.wav
+  VatPham_VoTuongBiMat.wav
+
+GiaoDien/
+  GiaoDien_BaoLoi.wav
+  GiaoDien_Chon.wav
+  GiaoDien_DiChuyen.wav
+  GiaoDien_MoCuaHang.wav
+  GiaoDien_MuaHang.wav
+  GiaoDien_TamDung.wav
+  GiaoDien_ThongBao.wav
+
+Boss: mỗi màn dùng bộ tiếng trong thư mục của màn đó — thay file nào chỉ đổi tiếng của boss đó.
+Resources/        bảng tra âm và AudioManager — không di chuyển
+_FileGocTaiVe/    file gốc đã tải mà game có dùng
+NGUON_AM_THANH.txt   mỗi âm lấy từ file nào, giấy phép
+
+Thêm sau:
+  Player/DiChuyen/NhanVat_BuocChan.wav    sfx_footstep
+  Resources/GameMixer.mixer               Audio Mixer: Master > Music, SFX

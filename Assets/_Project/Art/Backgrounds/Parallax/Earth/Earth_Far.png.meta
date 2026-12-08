@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: e7737c0efc0590f418840d3da93b64db
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2866833010447233363
+    second: Earth_Far_0
+  - first:
+      213: 9122054455644811316
+    second: Earth_Far_1
+  - first:
+      213: 2863984767853286883
+    second: Earth_Far_2
+  - first:
+      213: -2930600508629691009
+    second: Earth_Far_3
+  - first:
+      213: 97730013273973040
+    second: Earth_Far_4
+  - first:
+      213: -2031186358356916253
+    second: Earth_Far_5
+  - first:
+      213: 435529648147391602
+    second: Earth_Far_6
+  - first:
+      213: -3708404506316492183
+    second: Earth_Far_7
+  - first:
+      213: 1347693836977341638
+    second: Earth_Far_8
+  - first:
+      213: -475707850321266138
+    second: Earth_Far_9
+  - first:
+      213: 7003131326647881540
+    second: Earth_Far_10
+  - first:
+      213: 6794774265441395316
+    second: Earth_Far_11
+  - first:
+      213: -297269476911072834
+    second: Earth_Far_12
+  - first:
+      213: -5698290672815218178
+    second: Earth_Far_13
+  - first:
+      213: 6225868826469397204
+    second: Earth_Far_14
+  - first:
+      213: 6371072604041712977
+    second: Earth_Far_15
+  - first:
+      213: 8217850721344260424
+    second: Earth_Far_16
+  - first:
+      213: -3538336817539174651
+    second: Earth_Far_17
+  - first:
+      213: 8317398146639368344
+    second: Earth_Far_18
+  - first:
+      213: 8257097195374649045
+    second: Earth_Far_19
+  - first:
+      213: -9145505876488413469
+    second: Earth_Far_20
+  - first:
+      213: -4303569085300992932
+    second: Earth_Far_21
+  - first:
+      213: -7425449117907389160
+    second: Earth_Far_22
+  - first:
+      213: -9083562291977774361
+    second: Earth_Far_23
+  - first:
+      213: 4893250874818621971
+    second: Earth_Far_24
+  - first:
+      213: 3985477843321888284
+    second: Earth_Far_25
+  - first:
+      213: 8048076924207762149
+    second: Earth_Far_26
+  - first:
+      213: -6927190167485695323
+    second: Earth_Far_27
+  - first:
+      213: -642560428856953087
+    second: Earth_Far_28
+  - first:
+      213: -10496833932918705
+    second: Earth_Far_29
+  - first:
+      213: 2808250179968098083
+    second: Earth_Far_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Earth_Far_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35132121f6909c720800000000000000
+      internalID: 2866833010447233363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_1
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 498
+        width: 10
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4307a7a523c089e70800000000000000
+      internalID: 9122054455644811316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_2
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 515
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5560ae8faeeb720800000000000000
+      internalID: 2863984767853286883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_3
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 495
+        width: 7
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f755c884d5a6457d0800000000000000
+      internalID: -2930600508629691009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_4
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 515
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031e615ede43b5100800000000000000
+      internalID: 97730013273973040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_5
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 512
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7448dc4c6cfc3e0800000000000000
+      internalID: -2031186358356916253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_6
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 506
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274e9fe48ef4b0600800000000000000
+      internalID: 435529648147391602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9623c8ddfb9198cc0800000000000000
+      internalID: -3708404506316492183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_8
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 502
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c484038768f3b210800000000000000
+      internalID: 1347693836977341638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_9
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 497
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a7cb40b32f569f0800000000000000
+      internalID: -475707850321266138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_10
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 498
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44fc14066de103160800000000000000
+      internalID: 7003131326647881540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_11
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 495
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472a994b133eb4e50800000000000000
+      internalID: 6794774265441395316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_12
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 472
+        width: 47
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9362a5cf2efdbf0800000000000000
+      internalID: -297269476911072834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_13
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 472
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef16debe2da9be0b0800000000000000
+      internalID: -5698290672815218178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_14
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 480
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2f2eb26bab66650800000000000000
+      internalID: 6225868826469397204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_15
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 475
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155112a27c89a6850800000000000000
+      internalID: 6371072604041712977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_16
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 472
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84989e6e0bbab0270800000000000000
+      internalID: 8217850721344260424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_17
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 457
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f24ee496d45eec0800000000000000
+      internalID: -3538336817539174651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_18
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 460
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8909ee10c855d6370800000000000000
+      internalID: 8317398146639368344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_19
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de1e26b62a179270800000000000000
+      internalID: 8257097195374649045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_20
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 0
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee19ac3cd2a41180800000000000000
+      internalID: -9145505876488413469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_21
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 0
+        width: 22
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54184cd7b6a644c0800000000000000
+      internalID: -4303569085300992932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_22
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 0
+        width: 294
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81574657e5183f890800000000000000
+      internalID: -7425449117907389160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_23
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 0
+        width: 203
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea1883e834b0f180800000000000000
+      internalID: -9083562291977774361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_24
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 0
+        width: 125
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312fe6ebeb158e340800000000000000
+      internalID: 4893250874818621971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_25
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 0
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e14678bf24f4730800000000000000
+      internalID: 3985477843321888284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_26
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 0
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea0c60725380bf60800000000000000
+      internalID: 8048076924207762149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_27
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 0
+        width: 56
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aabf679e3daddf90800000000000000
+      internalID: -6927190167485695323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_28
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 0
+        width: 55
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1073243c1ba2517f0800000000000000
+      internalID: -642560428856953087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_29
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 0
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4089266f25badff0800000000000000
+      internalID: -10496833932918705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Far_30
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fdc61f8a8e8f620800000000000000
+      internalID: 2808250179968098083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Earth_Far_0: 2866833010447233363
+      Earth_Far_1: 9122054455644811316
+      Earth_Far_10: 7003131326647881540
+      Earth_Far_11: 6794774265441395316
+      Earth_Far_12: -297269476911072834
+      Earth_Far_13: -5698290672815218178
+      Earth_Far_14: 6225868826469397204
+      Earth_Far_15: 6371072604041712977
+      Earth_Far_16: 8217850721344260424
+      Earth_Far_17: -3538336817539174651
+      Earth_Far_18: 8317398146639368344
+      Earth_Far_19: 8257097195374649045
+      Earth_Far_2: 2863984767853286883
+      Earth_Far_20: -9145505876488413469
+      Earth_Far_21: -4303569085300992932
+      Earth_Far_22: -7425449117907389160
+      Earth_Far_23: -9083562291977774361
+      Earth_Far_24: 4893250874818621971
+      Earth_Far_25: 3985477843321888284
+      Earth_Far_26: 8048076924207762149
+      Earth_Far_27: -6927190167485695323
+      Earth_Far_28: -642560428856953087
+      Earth_Far_29: -10496833932918705
+      Earth_Far_3: -2930600508629691009
+      Earth_Far_30: 2808250179968098083
+      Earth_Far_4: 97730013273973040
+      Earth_Far_5: -2031186358356916253
+      Earth_Far_6: 435529648147391602
+      Earth_Far_7: -3708404506316492183
+      Earth_Far_8: 1347693836977341638
+      Earth_Far_9: -475707850321266138
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

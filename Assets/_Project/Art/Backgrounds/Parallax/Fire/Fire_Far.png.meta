@@ -1,0 +1,1482 @@
+fileFormatVersion: 2
+guid: 390f2909f487d1c449e23dff2aa00b37
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2808503072539006587
+    second: Fire_Far_0
+  - first:
+      213: -3116581342037577558
+    second: Fire_Far_1
+  - first:
+      213: 4805566219129322232
+    second: Fire_Far_2
+  - first:
+      213: -949173791879762262
+    second: Fire_Far_3
+  - first:
+      213: -3362100583582636310
+    second: Fire_Far_4
+  - first:
+      213: 1597125812277950574
+    second: Fire_Far_5
+  - first:
+      213: 5459423424296019540
+    second: Fire_Far_6
+  - first:
+      213: 1180016004696975451
+    second: Fire_Far_7
+  - first:
+      213: 807444607986361629
+    second: Fire_Far_8
+  - first:
+      213: 3813860936912348511
+    second: Fire_Far_9
+  - first:
+      213: 6182921528636909899
+    second: Fire_Far_10
+  - first:
+      213: -4186144666050305780
+    second: Fire_Far_11
+  - first:
+      213: 3105269395297386705
+    second: Fire_Far_12
+  - first:
+      213: -8858520875385376085
+    second: Fire_Far_13
+  - first:
+      213: -5167141594825805798
+    second: Fire_Far_14
+  - first:
+      213: -3222452713067776782
+    second: Fire_Far_15
+  - first:
+      213: -5136702624462401930
+    second: Fire_Far_16
+  - first:
+      213: -2605692455792980429
+    second: Fire_Far_17
+  - first:
+      213: -4323072098362224183
+    second: Fire_Far_18
+  - first:
+      213: -2840873239640455939
+    second: Fire_Far_19
+  - first:
+      213: -4595461009828869553
+    second: Fire_Far_20
+  - first:
+      213: 6884604863875362466
+    second: Fire_Far_21
+  - first:
+      213: 2270804018102523104
+    second: Fire_Far_22
+  - first:
+      213: 9119521104714394423
+    second: Fire_Far_23
+  - first:
+      213: -6653399770200629127
+    second: Fire_Far_24
+  - first:
+      213: 7069346723531527653
+    second: Fire_Far_25
+  - first:
+      213: 6708414404767387116
+    second: Fire_Far_26
+  - first:
+      213: 6427691939016963209
+    second: Fire_Far_27
+  - first:
+      213: 8228189565383448093
+    second: Fire_Far_28
+  - first:
+      213: -3431807867594491642
+    second: Fire_Far_29
+  - first:
+      213: 3630218637535631549
+    second: Fire_Far_30
+  - first:
+      213: -7036887921239411316
+    second: Fire_Far_31
+  - first:
+      213: -2137399652246632133
+    second: Fire_Far_32
+  - first:
+      213: 5460249007062300908
+    second: Fire_Far_33
+  - first:
+      213: -5024249265849971934
+    second: Fire_Far_34
+  - first:
+      213: -3037017671731227094
+    second: Fire_Far_35
+  - first:
+      213: -5468298811183040162
+    second: Fire_Far_36
+  - first:
+      213: -4415658490220590754
+    second: Fire_Far_37
+  - first:
+      213: 8386680007324948396
+    second: Fire_Far_38
+  - first:
+      213: -7877795639401868627
+    second: Fire_Far_39
+  - first:
+      213: 1141878053277132341
+    second: Fire_Far_40
+  - first:
+      213: -5414388407394463365
+    second: Fire_Far_41
+  - first:
+      213: 5336818748836708105
+    second: Fire_Far_42
+  - first:
+      213: 8609254676523202849
+    second: Fire_Far_43
+  - first:
+      213: -7747412074613793370
+    second: Fire_Far_44
+  - first:
+      213: -5045881737915344026
+    second: Fire_Far_45
+  - first:
+      213: 8521895624825574402
+    second: Fire_Far_46
+  - first:
+      213: 992010038625297089
+    second: Fire_Far_47
+  - first:
+      213: -1092803517814213174
+    second: Fire_Far_48
+  - first:
+      213: -2602106225467613173
+    second: Fire_Far_49
+  - first:
+      213: -4038212870670095534
+    second: Fire_Far_50
+  - first:
+      213: 8564025528263128845
+    second: Fire_Far_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fire_Far_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 396
+        width: 100
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76d7451aaec9f620800000000000000
+      internalID: 2808503072539006587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_1
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 468
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa07d3228cdafb4d0800000000000000
+      internalID: -3116581342037577558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_2
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 474
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8faf1dbe30dc0b240800000000000000
+      internalID: 4805566219129322232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_3
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 526
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae65e8177bd3d2f0800000000000000
+      internalID: -949173791879762262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_4
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 423
+        width: 49
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae66c68155b6751d0800000000000000
+      internalID: -3362100583582636310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_5
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 385
+        width: 157
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e683f6ed6712a2610800000000000000
+      internalID: 1597125812277950574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_6
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 465
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4566c9bdda4c3cb40800000000000000
+      internalID: 5459423424296019540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_7
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 455
+        width: 104
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b582d35ed42406010800000000000000
+      internalID: 1180016004696975451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_8
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 447
+        width: 133
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15e4dac79e943b00800000000000000
+      internalID: 807444607986361629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_9
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 396
+        width: 45
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55266fb05e8de430800000000000000
+      internalID: 3813860936912348511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_10
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 451
+        width: 18
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49a48c2f562ec550800000000000000
+      internalID: 6182921528636909899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_11
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 396
+        width: 238
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01eca9fa93d7e5c0800000000000000
+      internalID: -4186144666050305780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_12
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 472
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0c7960012281b20800000000000000
+      internalID: 3105269395297386705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_13
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 471
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2b543c236301580800000000000000
+      internalID: -8858520875385376085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_14
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 455
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a103340a810aa48b0800000000000000
+      internalID: -5167141594825805798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_15
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 438
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4f91ca45c8743d0800000000000000
+      internalID: -3222452713067776782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_16
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 438
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e0a10bd24c6b8b0800000000000000
+      internalID: -5136702624462401930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_17
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 426
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e4b8a5488b6dbd0800000000000000
+      internalID: -2605692455792980429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_18
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 411
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c197b6c4dc5104c0800000000000000
+      internalID: -4323072098362224183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_19
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 412
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4415317d03398d0800000000000000
+      internalID: -2840873239640455939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_20
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 404
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a0ef13f84a930c0800000000000000
+      internalID: -4595461009828869553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_21
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 421
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aea732c5a70b8f50800000000000000
+      internalID: 6884604863875362466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_22
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 398
+        width: 48
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4d7852934838f10800000000000000
+      internalID: 2270804018102523104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 406
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73bed20a02c0f8e70800000000000000
+      internalID: 9119521104714394423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_24
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 387
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970a68409206aa3a0800000000000000
+      internalID: -6653399770200629127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_25
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 311
+        width: 71
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e51b2ad36d5b1260800000000000000
+      internalID: 7069346723531527653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_26
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 385
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced0642cb53191d50800000000000000
+      internalID: 6708414404767387116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_27
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 402
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9847fbe53cfb33950800000000000000
+      internalID: 6427691939016963209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_28
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 295
+        width: 52
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16914d90d6603270800000000000000
+      internalID: 8228189565383448093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_29
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 406
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609b3aa4de4cf50d0800000000000000
+      internalID: -3431807867594491642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 363
+        width: 5
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8505bfd90216230800000000000000
+      internalID: 3630218637535631549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_31
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 387
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85b94af7b3f75e90800000000000000
+      internalID: -7036887921239411316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_32
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 388
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39cbc8375e6652e0800000000000000
+      internalID: -2137399652246632133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_33
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 387
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8b023da83b6cb40800000000000000
+      internalID: 5460249007062300908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_34
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 383
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22bcefd89e7464ab0800000000000000
+      internalID: -5024249265849971934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_35
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 387
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2650e3b4885ad5d0800000000000000
+      internalID: -3037017671731227094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_36
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 354
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e597eb91433bc14b0800000000000000
+      internalID: -5468298811183040162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_37
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 381
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59c6f09ffd68b2c0800000000000000
+      internalID: -4415658490220590754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_38
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 354
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca759793809736470800000000000000
+      internalID: 8386680007324948396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_39
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 371
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da29454ba927ca290800000000000000
+      internalID: -7877795639401868627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_40
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 335
+        width: 54
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536e56e1a04c8df00800000000000000
+      internalID: 1141878053277132341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_41
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 355
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71924d1e6a3cd4b0800000000000000
+      internalID: -5414388407394463365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_42
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 346
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f7e0b5060301a40800000000000000
+      internalID: 5336818748836708105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_43
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 363
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1293907b3873a7770800000000000000
+      internalID: 8609254676523202849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_44
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 348
+        width: 54
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad921404c9ab7490800000000000000
+      internalID: -7747412074613793370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_45
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 367
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66bdce82b4d69f9b0800000000000000
+      internalID: -5045881737915344026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_46
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 343
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2041faa7bead34670800000000000000
+      internalID: 8521895624825574402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_47
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 356
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2e1edcfd354cd00800000000000000
+      internalID: 992010038625297089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_48
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 323
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5f26f8df495d0f0800000000000000
+      internalID: -1092803517814213174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_49
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 358
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00ab2bac2673ebd0800000000000000
+      internalID: -2602106225467613173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_50
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 359
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b6c4c1ac265f7c0800000000000000
+      internalID: -4038212870670095534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire_Far_51
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 360
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07308308d789d670800000000000000
+      internalID: 8564025528263128845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fire_Far_0: 2808503072539006587
+      Fire_Far_1: -3116581342037577558
+      Fire_Far_10: 6182921528636909899
+      Fire_Far_11: -4186144666050305780
+      Fire_Far_12: 3105269395297386705
+      Fire_Far_13: -8858520875385376085
+      Fire_Far_14: -5167141594825805798
+      Fire_Far_15: -3222452713067776782
+      Fire_Far_16: -5136702624462401930
+      Fire_Far_17: -2605692455792980429
+      Fire_Far_18: -4323072098362224183
+      Fire_Far_19: -2840873239640455939
+      Fire_Far_2: 4805566219129322232
+      Fire_Far_20: -4595461009828869553
+      Fire_Far_21: 6884604863875362466
+      Fire_Far_22: 2270804018102523104
+      Fire_Far_23: 9119521104714394423
+      Fire_Far_24: -6653399770200629127
+      Fire_Far_25: 7069346723531527653
+      Fire_Far_26: 6708414404767387116
+      Fire_Far_27: 6427691939016963209
+      Fire_Far_28: 8228189565383448093
+      Fire_Far_29: -3431807867594491642
+      Fire_Far_3: -949173791879762262
+      Fire_Far_30: 3630218637535631549
+      Fire_Far_31: -7036887921239411316
+      Fire_Far_32: -2137399652246632133
+      Fire_Far_33: 5460249007062300908
+      Fire_Far_34: -5024249265849971934
+      Fire_Far_35: -3037017671731227094
+      Fire_Far_36: -5468298811183040162
+      Fire_Far_37: -4415658490220590754
+      Fire_Far_38: 8386680007324948396
+      Fire_Far_39: -7877795639401868627
+      Fire_Far_4: -3362100583582636310
+      Fire_Far_40: 1141878053277132341
+      Fire_Far_41: -5414388407394463365
+      Fire_Far_42: 5336818748836708105
+      Fire_Far_43: 8609254676523202849
+      Fire_Far_44: -7747412074613793370
+      Fire_Far_45: -5045881737915344026
+      Fire_Far_46: 8521895624825574402
+      Fire_Far_47: 992010038625297089
+      Fire_Far_48: -1092803517814213174
+      Fire_Far_49: -2602106225467613173
+      Fire_Far_5: 1597125812277950574
+      Fire_Far_50: -4038212870670095534
+      Fire_Far_51: 8564025528263128845
+      Fire_Far_6: 5459423424296019540
+      Fire_Far_7: 1180016004696975451
+      Fire_Far_8: 807444607986361629
+      Fire_Far_9: 3813860936912348511
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

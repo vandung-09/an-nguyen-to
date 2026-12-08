@@ -1,0 +1,81 @@
+﻿NGUỒN ÂM THANH
+
+Hiệu ứng và nhạc ngắn: Kenney (www.kenney.nl), giấy phép CC0 1.0 (theo file License.txt trong từng gói):
+  RPG Audio, Impact Sounds, Interface Sounds, Sci-fi Sounds, Music Jingles.
+
+Nhạc nền: tải từ OpenGameArt.org. CẦN XÁC NHẬN tên bản, tác giả và giấy phép trên đúng trang đã tải trước khi phát hành:
+  Nhac_KhuRung, Nhac_HangDong, Nhac_PhongNghi, Nhac_DanhBoss, Nhac_Menu, Nhac_CuaHang (file "Buy Something!").
+
+Bảng ghép (âm trong game ← nguồn):
+  NhanVat_Nhay ← kenney_rpg-audio/Bay_Chuy+1__cloth1 + kenney_impact-sounds/NhanVat_Nhay__impactSoft_medium_000
+  NhanVat_NhayTrenKhong ← kenney_rpg-audio/NhanVat_NhayTrenKhong__cloth3 + kenney_sci-fi-sounds/NhanVat_NhayTrenKhong__forceField_000
+  NhanVat_TiepDat_1 ← kenney_impact-sounds/NhanVat_TiepDat__impactSoft_medium_001
+  NhanVat_TiepDat_2 ← kenney_impact-sounds/NhanVat_TiepDat__impactSoft_medium_002
+  NhanVat_Lan ← kenney_rpg-audio/NhanVat_Lan__cloth2 + kenney_rpg-audio/NhanVat_Lan__clothBelt
+  NhanVat_BiThuong ← kenney_impact-sounds/NhanVat_BiThuong__impactPunch_medium_000 + kenney_impact-sounds/NhanVat_BiThuong__impactSoft_heavy_000
+  NhanVat_GucNga ← kenney_impact-sounds/NhanVat_GucNga__impactPunch_heavy_000 + kenney_sci-fi-sounds/Bay_KhoiNghien_Nen+2__lowFrequency_explosion_001
+  NhanVat_Boi_1 ← kenney_sci-fi-sounds/Danh_BomNuocNo+2__slime_000
+  NhanVat_Boi_2 ← kenney_sci-fi-sounds/Boss_Gam+2__slime_001
+  NhanVat_RoiXuongNuoc ← kenney_sci-fi-sounds/Danh_BomNuocNo+2__slime_000 + kenney_impact-sounds/NhanVat_RoiXuongNuoc__footstep_snow_000
+  NhanVat_DichChuyen ← kenney_sci-fi-sounds/NhanVat_DichChuyen__forceField_001
+  NhanVat_UongThuoc ← kenney_interface-sounds/NhanVat_UongThuoc__drop_002 + kenney_interface-sounds/NhanVat_UongThuoc__drop_003 + kenney_interface-sounds/NhanVat_UongThuoc__drop_001
+  Danh_ChemNhat1_a ← kenney_rpg-audio/Danh_ChemNhat1+1__knifeSlice
+  Danh_ChemNhat1_b ← kenney_rpg-audio/Danh_ChemNhat1+1__knifeSlice
+  Danh_ChemNhat2_a ← kenney_rpg-audio/Danh_ChemNhat2__knifeSlice2
+  Danh_ChemNhat2_b ← kenney_rpg-audio/Danh_ChemNhat2__knifeSlice2
+  Danh_ChemNhat3 ← kenney_rpg-audio/Danh_ChemNhat3__drawKnife2 + kenney_rpg-audio/Danh_ChemNhat1+1__knifeSlice
+  Danh_TrungDon_1 ← kenney_impact-sounds/Danh_TrungDon__impactPunch_medium_001 + kenney_impact-sounds/Danh_TrungDon__impactMetal_light_000
+  Danh_TrungDon_2 ← kenney_impact-sounds/Danh_TrungDon__impactPunch_medium_002 + kenney_impact-sounds/Danh_TrungDon__impactMetal_light_001
+  Quai_Chet ← kenney_impact-sounds/Quai_Chet__impactSoft_heavy_001 + kenney_sci-fi-sounds/Boss_Gam+2__slime_001
+  Danh_NemBom ← kenney_rpg-audio/Danh_NemBom__cloth4
+  Danh_BomNo_1 ← kenney_sci-fi-sounds/Danh_BomNo__explosionCrunch_000 + kenney_sci-fi-sounds/Boss_DapDat+1__lowFrequency_explosion_000
+  Danh_BomNo_2 ← kenney_sci-fi-sounds/Boss_GucNga+1__explosionCrunch_002 + kenney_sci-fi-sounds/Boss_DapDat+1__lowFrequency_explosion_000
+  Danh_BomNuocNo ← kenney_sci-fi-sounds/Danh_BomNuocNo__explosionCrunch_001 + kenney_sci-fi-sounds/Danh_BomNuocNo+2__slime_000
+  Quai_GoblinSapDanh ← kenney_interface-sounds/Quai_GoblinSapDanh__question_001
+  VatPham_NhatXu ← kenney_interface-sounds/VatPham_NhatXu__glass_001 + kenney_rpg-audio/VatPham_NhatXu__handleCoins2
+  VatPham_NhatThuoc ← kenney_interface-sounds/VatPham_NhatThuoc__glass_004 + kenney_interface-sounds/GiaoDien_MuaHang+1__confirmation_001
+  VatPham_VoBinh ← kenney_impact-sounds/VatPham_VoBinh__impactGlass_medium_000 + kenney_impact-sounds/VatPham_VoBinh__impactGlass_light_001
+  VatPham_MoRuong ← kenney_rpg-audio/CoQuan_CanGat+1__metalLatch + kenney_rpg-audio/VatPham_MoRuong__doorOpen_1 + kenney_rpg-audio/GiaoDien_MuaHang+1__handleCoins
+  VatPham_ChiaKhoa ← kenney_rpg-audio/VatPham_ChiaKhoa__metalClick + kenney_interface-sounds/VatPham_ChiaKhoa__confirmation_002
+  VatPham_VoTuongBiMat ← kenney_impact-sounds/Bay_ThachNhu_Vo+1__impactMining_000 + kenney_impact-sounds/VatPham_VoTuongBiMat__impactPlate_heavy_000 + kenney_impact-sounds/VatPham_VoTuongBiMat__impactMining_002
+  CoQuan_ChuongNghi ← kenney_impact-sounds/CoQuan_ChuongNghi__impactBell_heavy_000 + kenney_impact-sounds/CoQuan_ChuongNghi__impactBell_heavy_002
+  CoQuan_MoCua ← kenney_rpg-audio/CoQuan_MoCua__doorOpen_2 + kenney_rpg-audio/CoQuan_MoCua__creak1
+  CoQuan_CanGat ← kenney_rpg-audio/CoQuan_CanGat+1__metalLatch
+  CoQuan_KhoiDaNang ← kenney_sci-fi-sounds/CoQuan_KhoiDaNang__spaceEngineLow_000 + kenney_impact-sounds/CoQuan_KhoiDaNang__impactMining_001
+  CoQuan_CongSong ← kenney_rpg-audio/CoQuan_CongSong__doorClose_4 + kenney_impact-sounds/CoQuan_CongSong__impactMetal_heavy_000
+  CoQuan_SanSut_Sap ← kenney_impact-sounds/CoQuan_SanSut_Sap__impactMining_003 + kenney_impact-sounds/CoQuan_SanSut_Sap__impactPlank_medium_000
+  CoQuan_SanSut_Rung ← kenney_impact-sounds/CoQuan_SanSut_Rung__footstep_concrete_000 + kenney_impact-sounds/CoQuan_SanSut_Rung__footstep_concrete_001 + kenney_impact-sounds/CoQuan_SanSut_Rung__footstep_concrete_002
+  Bay_Gai ← kenney_rpg-audio/Bay_Gai__drawKnife3
+  Bay_Chuy ← kenney_rpg-audio/Bay_Chuy+1__cloth1 + kenney_impact-sounds/Bay_Chuy__impactMetal_light_002
+  Bay_KhoiNghien_Nen ← kenney_impact-sounds/Bay_KhoiNghien_Nen__impactPlate_heavy_001 + kenney_sci-fi-sounds/Bay_KhoiNghien_Nen+2__lowFrequency_explosion_001
+  Bay_KhoiNghien_BaoTruoc ← kenney_rpg-audio/Bay_KhoiNghien_BaoTruoc__creak2
+  Bay_SungNuoc_Set ← kenney_sci-fi-sounds/Bay_SungNuoc_Set__explosionCrunch_003
+  Bay_ThachNhu_Nut ← kenney_impact-sounds/Bay_ThachNhu_Nut__impactMining_004
+  Bay_ThachNhu_Vo ← kenney_impact-sounds/Bay_ThachNhu_Vo__impactGlass_heavy_001 + kenney_impact-sounds/Bay_ThachNhu_Vo+1__impactMining_000
+  Bay_CotPhun_Phun ← kenney_sci-fi-sounds/Bay_CotPhun_Phun__thrusterFire_000
+  Bay_CotPhun_BaoTruoc ← kenney_sci-fi-sounds/Bay_CotPhun_BaoTruoc__thrusterFire_001
+  Boss_BaoTruocDon ← kenney_sci-fi-sounds/Boss_BaoTruocDon__forceField_002
+  Boss_Gam ← kenney_sci-fi-sounds/Boss_Gam__spaceEngineLarge_000 + kenney_sci-fi-sounds/Boss_Gam+2__slime_001
+  Boss_DapDat ← kenney_sci-fi-sounds/Boss_DapDat+1__lowFrequency_explosion_000 + kenney_impact-sounds/Boss_DapDat__impactPlate_heavy_002
+  Boss_Ban ← kenney_sci-fi-sounds/Boss_Ban__laserLarge_002
+  Boss_GucNga ← kenney_sci-fi-sounds/Boss_GucNga__explosionCrunch_004 + kenney_sci-fi-sounds/Bay_KhoiNghien_Nen+2__lowFrequency_explosion_001 + kenney_sci-fi-sounds/Boss_GucNga+1__explosionCrunch_002
+  GiaoDien_Chon ← kenney_interface-sounds/GiaoDien_Chon__select_001
+  GiaoDien_DiChuyen ← kenney_interface-sounds/GiaoDien_DiChuyen__tick_002
+  GiaoDien_BaoLoi ← kenney_interface-sounds/GiaoDien_BaoLoi__error_004
+  GiaoDien_TamDung ← kenney_interface-sounds/GiaoDien_TamDung__toggle_002
+  GiaoDien_ThongBao ← kenney_interface-sounds/GiaoDien_ThongBao__pluck_001
+  GiaoDien_MoCuaHang ← kenney_rpg-audio/GiaoDien_MoCuaHang__bookOpen + kenney_rpg-audio/GiaoDien_MoCuaHang__handleSmallLeather + kenney_interface-sounds/GiaoDien_MoCuaHang__open_001
+  GiaoDien_MuaHang ← kenney_rpg-audio/GiaoDien_MuaHang+1__handleCoins + kenney_interface-sounds/GiaoDien_MuaHang+1__confirmation_001
+  NhacNgan_NhatAn ← kenney_music-jingles/NhacNgan_NhatAn__jingles_STEEL07
+  NhacNgan_NhatChiaKhoa ← kenney_music-jingles/NhacNgan_NhatChiaKhoa__jingles_PIZZI07
+  NhacNgan_ChienThang ← kenney_music-jingles/NhacNgan_ChienThang__jingles_NES00
+  Nhac_KhuRung ← music/Nhac_KhuRung
+  Nhac_HangDong ← music/Nhac_HangDong
+  Nhac_PhongNghi ← music/Nhac_PhongNghi
+  Nhac_DanhBoss ← music/Nhac_DanhBoss
+  Nhac_Menu ← music/Nhac_Menu
+  Nhac_CuaHang ← music/Nhac_CuaHang
+
+Hiệu ứng đã được biên tập lại từ file gốc: cắt khoảng lặng, ghép lớp, đổi cao độ, cân âm lượng.
+
+  NhanVat_BuocChan: kenney_impact-sounds/footstep_concrete_003 + 004 (CC0)

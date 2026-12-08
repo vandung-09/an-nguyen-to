@@ -1,0 +1,2 @@
+﻿GNU Unifont 16.0.01 - Roman Czyborra, Paul Hardy va cong dong. https://unifoundry.com/unifont/
+Giay phep: SIL Open Font License 1.1 (xem Unifont_OFL-1.1.txt). Duoc dung thuong mai; ghi cong trong phan Credits cua game.

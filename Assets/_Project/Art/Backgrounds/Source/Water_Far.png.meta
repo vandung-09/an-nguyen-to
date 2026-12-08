@@ -1,0 +1,1274 @@
+fileFormatVersion: 2
+guid: bef26d6619f39a64da74e54c6741c312
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8723252169975566590
+    second: Water_Far_0
+  - first:
+      213: 5165793277084559103
+    second: Water_Far_1
+  - first:
+      213: 839739263515672725
+    second: Water_Far_2
+  - first:
+      213: 7120293864819757884
+    second: Water_Far_3
+  - first:
+      213: 5321316065125411830
+    second: Water_Far_4
+  - first:
+      213: -6592829094197239401
+    second: Water_Far_5
+  - first:
+      213: 291439720289905316
+    second: Water_Far_6
+  - first:
+      213: -4947239579392033591
+    second: Water_Far_7
+  - first:
+      213: 603985376255654411
+    second: Water_Far_8
+  - first:
+      213: -2613776859934008167
+    second: Water_Far_9
+  - first:
+      213: 7762672741495134166
+    second: Water_Far_10
+  - first:
+      213: 3648128365633785597
+    second: Water_Far_11
+  - first:
+      213: -859452102870370842
+    second: Water_Far_12
+  - first:
+      213: -6973552980122991210
+    second: Water_Far_13
+  - first:
+      213: -1138249658506268756
+    second: Water_Far_14
+  - first:
+      213: -5573330335632159498
+    second: Water_Far_15
+  - first:
+      213: 7807309885930232243
+    second: Water_Far_16
+  - first:
+      213: 6083813104042053014
+    second: Water_Far_17
+  - first:
+      213: 653435035508166522
+    second: Water_Far_18
+  - first:
+      213: 9121442490881742588
+    second: Water_Far_19
+  - first:
+      213: 3689682746022606315
+    second: Water_Far_20
+  - first:
+      213: 5095796659501345166
+    second: Water_Far_21
+  - first:
+      213: -896115573670885033
+    second: Water_Far_22
+  - first:
+      213: 4511927721568898759
+    second: Water_Far_23
+  - first:
+      213: 2716824667529820944
+    second: Water_Far_24
+  - first:
+      213: -6651424947316124934
+    second: Water_Far_25
+  - first:
+      213: -5529838064490193911
+    second: Water_Far_26
+  - first:
+      213: -8048747510568205219
+    second: Water_Far_27
+  - first:
+      213: 3095880363683117066
+    second: Water_Far_28
+  - first:
+      213: -2991717700622416544
+    second: Water_Far_29
+  - first:
+      213: -6657643666837297530
+    second: Water_Far_30
+  - first:
+      213: -5748958733904829137
+    second: Water_Far_31
+  - first:
+      213: 8250287328603605915
+    second: Water_Far_32
+  - first:
+      213: 2326861680358773311
+    second: Water_Far_33
+  - first:
+      213: -5726405788928743475
+    second: Water_Far_34
+  - first:
+      213: 8449767992770386008
+    second: Water_Far_35
+  - first:
+      213: -9167497019927867346
+    second: Water_Far_36
+  - first:
+      213: -2640241238974329286
+    second: Water_Far_37
+  - first:
+      213: -6236773878854675474
+    second: Water_Far_38
+  - first:
+      213: 1651747707833693865
+    second: Water_Far_39
+  - first:
+      213: 8393484784019734238
+    second: Water_Far_40
+  - first:
+      213: 3089226133510456526
+    second: Water_Far_41
+  - first:
+      213: 2035618956448039887
+    second: Water_Far_42
+  - first:
+      213: -5902583080525573347
+    second: Water_Far_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Water_Far_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 489
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f63728e58c0f680800000000000000
+      internalID: -8723252169975566590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 440
+        width: 13
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6e9bfad9590b740800000000000000
+      internalID: 5165793277084559103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_2
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 468
+        width: 105
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590ccc9396a57ab00800000000000000
+      internalID: 839739263515672725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_3
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 442
+        width: 36
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3399fc8b8d50d260800000000000000
+      internalID: 7120293864819757884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_4
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 402
+        width: 113
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb216784cc19d940800000000000000
+      internalID: 5321316065125411830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_5
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 436
+        width: 16
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791638f7ed09184a0800000000000000
+      internalID: -6592829094197239401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_6
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 453
+        width: 51
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aaa159a1e66b0400800000000000000
+      internalID: 291439720289905316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_7
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 446
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ccb59b60dfd75bb0800000000000000
+      internalID: -4947239579392033591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_8
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 423
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0abf39ef79c16800800000000000000
+      internalID: 603985376255654411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_9
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 67
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c5f755bcff9bbd0800000000000000
+      internalID: -2613776859934008167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_10
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 70
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7dc60eabd8abb60800000000000000
+      internalID: 7762672741495134166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_11
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 70
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfec0a08b61c0a230800000000000000
+      internalID: 3648128365633785597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_12
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 66
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5f2f2bddc9214f0800000000000000
+      internalID: -859452102870370842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_13
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 53
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69507651386f83f90800000000000000
+      internalID: -6973552980122991210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 64
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf260f57ff1430f0800000000000000
+      internalID: -1138249658506268756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_15
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 64
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc8cb8a69d87a2b0800000000000000
+      internalID: -5573330335632159498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_16
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 50
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b95442f9f2295c60800000000000000
+      internalID: 7807309885930232243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_17
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 68
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d0b42e8cb0e6450800000000000000
+      internalID: 6083813104042053014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_18
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 63
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f4247e3b7711900800000000000000
+      internalID: 653435035508166522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_19
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 42
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf619243e9fd59e70800000000000000
+      internalID: 9121442490881742588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_20
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 56
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5b092a8e2643330800000000000000
+      internalID: 3689682746022606315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_21
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 55
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8923392018e7b640800000000000000
+      internalID: 5095796659501345166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_22
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 36
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759c6a132ab5093f0800000000000000
+      internalID: -896115573670885033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_23
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 45
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce0a588b569d9e30800000000000000
+      internalID: 4511927721568898759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_24
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 0
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b322904a914b520800000000000000
+      internalID: 2716824667529820944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_25
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 45
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af21d0d404461b3a0800000000000000
+      internalID: -6651424947316124934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_26
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 33
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cd0a424911243b0800000000000000
+      internalID: -5529838064490193911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_27
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 36
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54c5c188ca1d4090800000000000000
+      internalID: -8048747510568205219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_28
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 11
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a087070c9c6c6fa20800000000000000
+      internalID: 3095880363683117066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_29
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 0
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06507222a984b76d0800000000000000
+      internalID: -2991717700622416544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_30
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686a805db5c4b93a0800000000000000
+      internalID: -6657643666837297530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_31
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 0
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f252935ad789730b0800000000000000
+      internalID: -5748958733904829137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_32
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 6
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b035c0d98ee7270800000000000000
+      internalID: 8250287328603605915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_33
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 2
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32d04bbe5caa4020800000000000000
+      internalID: 2326861680358773311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_34
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 0
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc769275648b780b0800000000000000
+      internalID: -5726405788928743475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_35
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 11
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8585b8b783b934570800000000000000
+      internalID: 8449767992770386008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_36
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 0
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e205fb7280286c080800000000000000
+      internalID: -9167497019927867346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_37
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 4
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e099de49afb5bd0800000000000000
+      internalID: -2640241238974329286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_38
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 0
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee39e6673378279a0800000000000000
+      internalID: -6236773878854675474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_39
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 0
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a63ef7f9cf2ce610800000000000000
+      internalID: 1651747707833693865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_40
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 0
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede7423c0f5ab7470800000000000000
+      internalID: 8393484784019734238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_41
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 2
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec48ebe0dc22fda20800000000000000
+      internalID: 3089226133510456526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_42
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3032dd7a8ff3c10800000000000000
+      internalID: 2035618956448039887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_Far_43
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 0
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13da0426ffc51ea0800000000000000
+      internalID: -5902583080525573347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Water_Far_0: -8723252169975566590
+      Water_Far_1: 5165793277084559103
+      Water_Far_10: 7762672741495134166
+      Water_Far_11: 3648128365633785597
+      Water_Far_12: -859452102870370842
+      Water_Far_13: -6973552980122991210
+      Water_Far_14: -1138249658506268756
+      Water_Far_15: -5573330335632159498
+      Water_Far_16: 7807309885930232243
+      Water_Far_17: 6083813104042053014
+      Water_Far_18: 653435035508166522
+      Water_Far_19: 9121442490881742588
+      Water_Far_2: 839739263515672725
+      Water_Far_20: 3689682746022606315
+      Water_Far_21: 5095796659501345166
+      Water_Far_22: -896115573670885033
+      Water_Far_23: 4511927721568898759
+      Water_Far_24: 2716824667529820944
+      Water_Far_25: -6651424947316124934
+      Water_Far_26: -5529838064490193911
+      Water_Far_27: -8048747510568205219
+      Water_Far_28: 3095880363683117066
+      Water_Far_29: -2991717700622416544
+      Water_Far_3: 7120293864819757884
+      Water_Far_30: -6657643666837297530
+      Water_Far_31: -5748958733904829137
+      Water_Far_32: 8250287328603605915
+      Water_Far_33: 2326861680358773311
+      Water_Far_34: -5726405788928743475
+      Water_Far_35: 8449767992770386008
+      Water_Far_36: -9167497019927867346
+      Water_Far_37: -2640241238974329286
+      Water_Far_38: -6236773878854675474
+      Water_Far_39: 1651747707833693865
+      Water_Far_4: 5321316065125411830
+      Water_Far_40: 8393484784019734238
+      Water_Far_41: 3089226133510456526
+      Water_Far_42: 2035618956448039887
+      Water_Far_43: -5902583080525573347
+      Water_Far_5: -6592829094197239401
+      Water_Far_6: 291439720289905316
+      Water_Far_7: -4947239579392033591
+      Water_Far_8: 603985376255654411
+      Water_Far_9: -2613776859934008167
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

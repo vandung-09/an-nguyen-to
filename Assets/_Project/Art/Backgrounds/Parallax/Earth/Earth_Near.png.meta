@@ -1,0 +1,1170 @@
+fileFormatVersion: 2
+guid: 9661d5a56917c044499c89d7eaa29ac3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8718537404256674061
+    second: Earth_Near_0
+  - first:
+      213: 5629796089111805655
+    second: Earth_Near_1
+  - first:
+      213: 1183148734664966143
+    second: Earth_Near_2
+  - first:
+      213: -8643384188708059815
+    second: Earth_Near_3
+  - first:
+      213: -1792020969382018706
+    second: Earth_Near_4
+  - first:
+      213: -4876807397118042469
+    second: Earth_Near_5
+  - first:
+      213: -8396825540497096663
+    second: Earth_Near_6
+  - first:
+      213: -7244255662961177633
+    second: Earth_Near_7
+  - first:
+      213: -5404508079038911818
+    second: Earth_Near_8
+  - first:
+      213: 5695659535416937732
+    second: Earth_Near_9
+  - first:
+      213: 8760852154759296853
+    second: Earth_Near_10
+  - first:
+      213: -2359208761620862277
+    second: Earth_Near_11
+  - first:
+      213: 8267134822362391096
+    second: Earth_Near_12
+  - first:
+      213: -3929074543312924174
+    second: Earth_Near_13
+  - first:
+      213: -3062650873156323132
+    second: Earth_Near_14
+  - first:
+      213: -2672245865847367323
+    second: Earth_Near_15
+  - first:
+      213: 5798293478291059259
+    second: Earth_Near_16
+  - first:
+      213: -3826525466029218516
+    second: Earth_Near_17
+  - first:
+      213: 3046963846286889462
+    second: Earth_Near_18
+  - first:
+      213: -990927913759609490
+    second: Earth_Near_19
+  - first:
+      213: -2066748769900629755
+    second: Earth_Near_20
+  - first:
+      213: -4704020694163720903
+    second: Earth_Near_21
+  - first:
+      213: 5645413819608646599
+    second: Earth_Near_22
+  - first:
+      213: 3060602686894554437
+    second: Earth_Near_23
+  - first:
+      213: 3548199074811923068
+    second: Earth_Near_24
+  - first:
+      213: -2896560340603363619
+    second: Earth_Near_25
+  - first:
+      213: 3131728442891930379
+    second: Earth_Near_26
+  - first:
+      213: -8025915909573585174
+    second: Earth_Near_27
+  - first:
+      213: 3938896784741468106
+    second: Earth_Near_28
+  - first:
+      213: -5084905187313334213
+    second: Earth_Near_29
+  - first:
+      213: -5344033685182801099
+    second: Earth_Near_30
+  - first:
+      213: 6785271567368430325
+    second: Earth_Near_31
+  - first:
+      213: 8772961462567254299
+    second: Earth_Near_32
+  - first:
+      213: 3506514681549219
+    second: Earth_Near_33
+  - first:
+      213: 3730000207673993251
+    second: Earth_Near_34
+  - first:
+      213: 7552591943913113179
+    second: Earth_Near_35
+  - first:
+      213: 516195355481437807
+    second: Earth_Near_36
+  - first:
+      213: 2337494363930945735
+    second: Earth_Near_37
+  - first:
+      213: -937621695135831139
+    second: Earth_Near_38
+  - first:
+      213: 1683745832732711377
+    second: Earth_Near_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Earth_Near_0
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 532
+        width: 84
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe13527c68810780800000000000000
+      internalID: -8718537404256674061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_1
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 228
+        width: 144
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de746117bd012e40800000000000000
+      internalID: 5629796089111805655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_2
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 0
+        width: 536
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff782e61836b6010800000000000000
+      internalID: 1183148734664966143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 430
+        height: 518
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95504deffd78c0880800000000000000
+      internalID: -8643384188708059815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_4
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 428
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e610fe14c667127e0800000000000000
+      internalID: -1792020969382018706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_5
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 399
+        width: 31
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e18c0c289125cb0800000000000000
+      internalID: -4876807397118042469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_6
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 435
+        width: 23
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9204eb1c8ab787b80800000000000000
+      internalID: -8396825540497096663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_7
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 371
+        width: 55
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb46133bdb377b90800000000000000
+      internalID: -7244255662961177633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_8
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 418
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba282359845ff4b0800000000000000
+      internalID: -5404508079038911818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_9
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 416
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40dc71aab2c0b0f40800000000000000
+      internalID: 5695659535416937732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_10
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 376
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557b4262e9cc49970800000000000000
+      internalID: 8760852154759296853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_11
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 359
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba69948128624fd0800000000000000
+      internalID: -2359208761620862277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_12
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 324
+        width: 42
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8322c2dd153cab270800000000000000
+      internalID: 8267134822362391096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_13
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 332
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f19dcd158f1979c0800000000000000
+      internalID: -3929074543312924174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_14
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 315
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c83a7ae1474f75d0800000000000000
+      internalID: -3062650873156323132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_15
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 271
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56959ad0b864aead0800000000000000
+      internalID: -2672245865847367323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_16
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 286
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32b005a23da77050800000000000000
+      internalID: 5798293478291059259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_17
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 258
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25a759cc5375eac0800000000000000
+      internalID: -3826525466029218516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_18
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 257
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f15365897df84a20800000000000000
+      internalID: 3046963846286889462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_19
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 260
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6de65600548f32f0800000000000000
+      internalID: -990927913759609490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_20
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 256
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501f812a1fe6153e0800000000000000
+      internalID: -2066748769900629755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_21
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 204
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935f8440a16f7beb0800000000000000
+      internalID: -4704020694163720903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_22
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 211
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3cadf45f9885e40800000000000000
+      internalID: 5645413819608646599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_23
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 213
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54db4fe8de1797a20800000000000000
+      internalID: 3060602686894554437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_24
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 218
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ac886624cbd3130800000000000000
+      internalID: 3548199074811923068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_25
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 178
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde1ad387b95dc7d0800000000000000
+      internalID: -2896560340603363619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_26
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 176
+        width: 43
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b8f8b1d62267b20800000000000000
+      internalID: 3131728442891930379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_27
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 189
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6d5bcd0083e9090800000000000000
+      internalID: -8025915909573585174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_28
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 125
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7817da1c5c9a630800000000000000
+      internalID: 3938896784741468106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_29
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 85
+        width: 31
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38c5a15ca9ce69b0800000000000000
+      internalID: -5084905187313334213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_30
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 142
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b15fe5dad26d5b0800000000000000
+      internalID: -5344033685182801099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_31
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 119
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2ad856a802a2e50800000000000000
+      internalID: 6785271567368430325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_32
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 110
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19338418f1dfb970800000000000000
+      internalID: 8772961462567254299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_33
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 67
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a15ef118257c0000800000000000000
+      internalID: 3506514681549219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_34
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 87
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328aa8e2d6f93c330800000000000000
+      internalID: 3730000207673993251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_35
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 16
+        width: 46
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b560b6e8b5230d860800000000000000
+      internalID: 7552591943913113179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_36
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 67
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f667d2ed0f4e92700800000000000000
+      internalID: 516195355481437807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_37
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 65
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8e49a4db2707020800000000000000
+      internalID: 2337494363930945735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_38
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 50
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9baab73906ecf2f0800000000000000
+      internalID: -937621695135831139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Near_39
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 18
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9d31cf9eddd5710800000000000000
+      internalID: 1683745832732711377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Earth_Near_0: -8718537404256674061
+      Earth_Near_1: 5629796089111805655
+      Earth_Near_10: 8760852154759296853
+      Earth_Near_11: -2359208761620862277
+      Earth_Near_12: 8267134822362391096
+      Earth_Near_13: -3929074543312924174
+      Earth_Near_14: -3062650873156323132
+      Earth_Near_15: -2672245865847367323
+      Earth_Near_16: 5798293478291059259
+      Earth_Near_17: -3826525466029218516
+      Earth_Near_18: 3046963846286889462
+      Earth_Near_19: -990927913759609490
+      Earth_Near_2: 1183148734664966143
+      Earth_Near_20: -2066748769900629755
+      Earth_Near_21: -4704020694163720903
+      Earth_Near_22: 5645413819608646599
+      Earth_Near_23: 3060602686894554437
+      Earth_Near_24: 3548199074811923068
+      Earth_Near_25: -2896560340603363619
+      Earth_Near_26: 3131728442891930379
+      Earth_Near_27: -8025915909573585174
+      Earth_Near_28: 3938896784741468106
+      Earth_Near_29: -5084905187313334213
+      Earth_Near_3: -8643384188708059815
+      Earth_Near_30: -5344033685182801099
+      Earth_Near_31: 6785271567368430325
+      Earth_Near_32: 8772961462567254299
+      Earth_Near_33: 3506514681549219
+      Earth_Near_34: 3730000207673993251
+      Earth_Near_35: 7552591943913113179
+      Earth_Near_36: 516195355481437807
+      Earth_Near_37: 2337494363930945735
+      Earth_Near_38: -937621695135831139
+      Earth_Near_39: 1683745832732711377
+      Earth_Near_4: -1792020969382018706
+      Earth_Near_5: -4876807397118042469
+      Earth_Near_6: -8396825540497096663
+      Earth_Near_7: -7244255662961177633
+      Earth_Near_8: -5404508079038911818
+      Earth_Near_9: 5695659535416937732
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

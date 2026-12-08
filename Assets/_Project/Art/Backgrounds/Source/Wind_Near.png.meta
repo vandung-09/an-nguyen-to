@@ -1,0 +1,1222 @@
+fileFormatVersion: 2
+guid: f80d33f42dc42aa4f9bb992f7f9f2b28
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3553981302053157012
+    second: Wind_Near_0
+  - first:
+      213: 2769729161784668977
+    second: Wind_Near_1
+  - first:
+      213: -6478668517326941015
+    second: Wind_Near_2
+  - first:
+      213: 5747252431193106322
+    second: Wind_Near_3
+  - first:
+      213: 1058489578029095862
+    second: Wind_Near_4
+  - first:
+      213: -1003220494210534391
+    second: Wind_Near_5
+  - first:
+      213: -4748463831135654026
+    second: Wind_Near_6
+  - first:
+      213: 240101667771333625
+    second: Wind_Near_7
+  - first:
+      213: -8530942769436456255
+    second: Wind_Near_8
+  - first:
+      213: -8716679112612245038
+    second: Wind_Near_9
+  - first:
+      213: 3922097207165379215
+    second: Wind_Near_10
+  - first:
+      213: 5459283867352747867
+    second: Wind_Near_11
+  - first:
+      213: 1586624220040524440
+    second: Wind_Near_12
+  - first:
+      213: -817861927969489456
+    second: Wind_Near_13
+  - first:
+      213: -2832220124371511162
+    second: Wind_Near_14
+  - first:
+      213: 7095283388942179131
+    second: Wind_Near_15
+  - first:
+      213: -8426587156143139176
+    second: Wind_Near_16
+  - first:
+      213: 2131346552347697669
+    second: Wind_Near_17
+  - first:
+      213: -5504119915985118883
+    second: Wind_Near_18
+  - first:
+      213: -340309215390183802
+    second: Wind_Near_19
+  - first:
+      213: 5982229638551359718
+    second: Wind_Near_20
+  - first:
+      213: 5990532272234202174
+    second: Wind_Near_21
+  - first:
+      213: 5162457389478440016
+    second: Wind_Near_22
+  - first:
+      213: 7917996189642298394
+    second: Wind_Near_23
+  - first:
+      213: -2602330639097313202
+    second: Wind_Near_24
+  - first:
+      213: 500326832527676022
+    second: Wind_Near_25
+  - first:
+      213: 1918930688320757053
+    second: Wind_Near_26
+  - first:
+      213: 3090831526876866149
+    second: Wind_Near_27
+  - first:
+      213: 3721713012605320033
+    second: Wind_Near_28
+  - first:
+      213: -1546536906972805939
+    second: Wind_Near_29
+  - first:
+      213: 1085229692691224208
+    second: Wind_Near_30
+  - first:
+      213: 6916236438789037758
+    second: Wind_Near_31
+  - first:
+      213: 7815556298834941238
+    second: Wind_Near_32
+  - first:
+      213: -3813099418732489198
+    second: Wind_Near_33
+  - first:
+      213: 2296596068264472975
+    second: Wind_Near_34
+  - first:
+      213: -2895622614450557309
+    second: Wind_Near_35
+  - first:
+      213: -3836248052301699009
+    second: Wind_Near_36
+  - first:
+      213: -8016424988759266398
+    second: Wind_Near_37
+  - first:
+      213: -7174519001984367328
+    second: Wind_Near_38
+  - first:
+      213: 5819941715648466222
+    second: Wind_Near_39
+  - first:
+      213: -8922778471299290838
+    second: Wind_Near_40
+  - first:
+      213: -7237618782275929065
+    second: Wind_Near_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wind_Near_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 501
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67cdb8e5d8bdaec0800000000000000
+      internalID: -3553981302053157012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_1
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 553
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133373c7ffd007620800000000000000
+      internalID: 2769729161784668977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_2
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 563
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a498371f452716a0800000000000000
+      internalID: -6478668517326941015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_3
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 555
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297e3cbc2a752cf40800000000000000
+      internalID: 5747252431193106322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_4
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 563
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb90e0c9a280be00800000000000000
+      internalID: 1058489578029095862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_5
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 0
+        width: 517
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904703b9648d312f0800000000000000
+      internalID: -1003220494210534391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_6
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 529
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f6e54dd411a1eb0800000000000000
+      internalID: -4748463831135654026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_7
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 430
+        width: 56
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb3d79d133055300800000000000000
+      internalID: 240101667771333625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_8
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 502
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca8d8400c00c9980800000000000000
+      internalID: -8530942769436456255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_9
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 502
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d11eafa782280780800000000000000
+      internalID: -8716679112612245038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_10
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 469
+        width: 40
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82e4a731a61e6630800000000000000
+      internalID: 3922097207165379215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_11
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 504
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fc499b0c543cb40800000000000000
+      internalID: 5459283867352747867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_12
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 439
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892fb836252d40610800000000000000
+      internalID: 1586624220040524440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_13
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 478
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ddff04e8ee56a4f0800000000000000
+      internalID: -817861927969489456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_14
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 450
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6889f197dcee1b8d0800000000000000
+      internalID: -2832220124371511162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_15
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 426
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bd0aa56a2877260800000000000000
+      internalID: 7095283388942179131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_16
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 425
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8961831a0afbe0b80800000000000000
+      internalID: -8426587156143139176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_17
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 446
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50220f1a560149d10800000000000000
+      internalID: 2131346552347697669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_18
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 424
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59dd8639107d93b0800000000000000
+      internalID: -5504119915985118883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_19
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 412
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e40e6529af64bf0800000000000000
+      internalID: -340309215390183802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_20
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 410
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0daaa3926250350800000000000000
+      internalID: 5982229638551359718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_21
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 410
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e348806cc55a22350800000000000000
+      internalID: 5990532272234202174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_22
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 376
+        width: 50
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ce3f3d4abb4a740800000000000000
+      internalID: 5162457389478440016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_23
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 420
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a149688459f52ed60800000000000000
+      internalID: 7917996189642298394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_24
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 410
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e484d7c421aa2ebd0800000000000000
+      internalID: -2602330639097313202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_25
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 397
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67298647a9481f600800000000000000
+      internalID: 500326832527676022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_26
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 378
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d54f94b4961aa10800000000000000
+      internalID: 1918930688320757053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_27
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 336
+        width: 41
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566e214d5e6d4ea20800000000000000
+      internalID: 3090831526876866149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_28
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 391
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bf948344e26a330800000000000000
+      internalID: 3721713012605320033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_29
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 383
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4cad380e8998ae0800000000000000
+      internalID: -1546536906972805939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_30
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 371
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096119cd7a28f0f00800000000000000
+      internalID: 1085229692691224208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_31
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 359
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe12a4b5686bff50800000000000000
+      internalID: 6916236438789037758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_32
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 370
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6359f129b0f667c60800000000000000
+      internalID: 7815556298834941238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_33
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 373
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21693350846251bc0800000000000000
+      internalID: -3813099418732489198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_34
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 343
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f817679c4f52fdf10800000000000000
+      internalID: 2296596068264472975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_35
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 350
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e2616e29ea0d7d0800000000000000
+      internalID: -2895622614450557309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_36
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 332
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38e544c8b8e2cac0800000000000000
+      internalID: -3836248052301699009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_37
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 86
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab607012ffefb090800000000000000
+      internalID: -8016424988759266398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_38
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 56
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0258e6cdafcfe6c90800000000000000
+      internalID: -7174519001984367328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_39
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 50
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d44bea72694c050800000000000000
+      internalID: 5819941715648466222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_40
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 37
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29e3b8514ceb2480800000000000000
+      internalID: -8922778471299290838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Near_41
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 7
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c7fb66010de8b90800000000000000
+      internalID: -7237618782275929065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wind_Near_0: -3553981302053157012
+      Wind_Near_1: 2769729161784668977
+      Wind_Near_10: 3922097207165379215
+      Wind_Near_11: 5459283867352747867
+      Wind_Near_12: 1586624220040524440
+      Wind_Near_13: -817861927969489456
+      Wind_Near_14: -2832220124371511162
+      Wind_Near_15: 7095283388942179131
+      Wind_Near_16: -8426587156143139176
+      Wind_Near_17: 2131346552347697669
+      Wind_Near_18: -5504119915985118883
+      Wind_Near_19: -340309215390183802
+      Wind_Near_2: -6478668517326941015
+      Wind_Near_20: 5982229638551359718
+      Wind_Near_21: 5990532272234202174
+      Wind_Near_22: 5162457389478440016
+      Wind_Near_23: 7917996189642298394
+      Wind_Near_24: -2602330639097313202
+      Wind_Near_25: 500326832527676022
+      Wind_Near_26: 1918930688320757053
+      Wind_Near_27: 3090831526876866149
+      Wind_Near_28: 3721713012605320033
+      Wind_Near_29: -1546536906972805939
+      Wind_Near_3: 5747252431193106322
+      Wind_Near_30: 1085229692691224208
+      Wind_Near_31: 6916236438789037758
+      Wind_Near_32: 7815556298834941238
+      Wind_Near_33: -3813099418732489198
+      Wind_Near_34: 2296596068264472975
+      Wind_Near_35: -2895622614450557309
+      Wind_Near_36: -3836248052301699009
+      Wind_Near_37: -8016424988759266398
+      Wind_Near_38: -7174519001984367328
+      Wind_Near_39: 5819941715648466222
+      Wind_Near_4: 1058489578029095862
+      Wind_Near_40: -8922778471299290838
+      Wind_Near_41: -7237618782275929065
+      Wind_Near_5: -1003220494210534391
+      Wind_Near_6: -4748463831135654026
+      Wind_Near_7: 240101667771333625
+      Wind_Near_8: -8530942769436456255
+      Wind_Near_9: -8716679112612245038
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

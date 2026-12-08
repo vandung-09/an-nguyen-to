@@ -1,0 +1,1274 @@
+fileFormatVersion: 2
+guid: 24b84d4685358794f87e1aebfd0bcb5b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6857196932428777480
+    second: Wind_Far_T_0
+  - first:
+      213: -6970640851769159888
+    second: Wind_Far_T_1
+  - first:
+      213: -8168177945831231491
+    second: Wind_Far_T_2
+  - first:
+      213: 6416527976126903263
+    second: Wind_Far_T_3
+  - first:
+      213: 6613073339885681780
+    second: Wind_Far_T_4
+  - first:
+      213: 7452780694020582070
+    second: Wind_Far_T_5
+  - first:
+      213: 161973320123712192
+    second: Wind_Far_T_6
+  - first:
+      213: -4278488245082632034
+    second: Wind_Far_T_7
+  - first:
+      213: 8788326920239850975
+    second: Wind_Far_T_8
+  - first:
+      213: -7712024822484601848
+    second: Wind_Far_T_9
+  - first:
+      213: -1669465168649977564
+    second: Wind_Far_T_10
+  - first:
+      213: 2160409083614262448
+    second: Wind_Far_T_11
+  - first:
+      213: 8094733599024218567
+    second: Wind_Far_T_12
+  - first:
+      213: -3797113446860853115
+    second: Wind_Far_T_13
+  - first:
+      213: 1640263672638905129
+    second: Wind_Far_T_14
+  - first:
+      213: 6351918579085573355
+    second: Wind_Far_T_15
+  - first:
+      213: 2281803093217192005
+    second: Wind_Far_T_16
+  - first:
+      213: -8295133687900527596
+    second: Wind_Far_T_17
+  - first:
+      213: -8822298112656778823
+    second: Wind_Far_T_18
+  - first:
+      213: -766074805291694971
+    second: Wind_Far_T_19
+  - first:
+      213: 8856137740750580631
+    second: Wind_Far_T_20
+  - first:
+      213: 6153731615792621761
+    second: Wind_Far_T_21
+  - first:
+      213: -401826768363281426
+    second: Wind_Far_T_22
+  - first:
+      213: 5130380235659276695
+    second: Wind_Far_T_23
+  - first:
+      213: -2178638798850723124
+    second: Wind_Far_T_24
+  - first:
+      213: 5673546875599113386
+    second: Wind_Far_T_25
+  - first:
+      213: 916372993312696336
+    second: Wind_Far_T_26
+  - first:
+      213: 5318522780601542876
+    second: Wind_Far_T_27
+  - first:
+      213: 7415944954209413029
+    second: Wind_Far_T_28
+  - first:
+      213: 1130906248971235478
+    second: Wind_Far_T_29
+  - first:
+      213: 3985904720179396037
+    second: Wind_Far_T_30
+  - first:
+      213: 8518950608315529069
+    second: Wind_Far_T_31
+  - first:
+      213: -1911252353383571799
+    second: Wind_Far_T_32
+  - first:
+      213: -5672286666354671615
+    second: Wind_Far_T_33
+  - first:
+      213: -8228453338159354007
+    second: Wind_Far_T_34
+  - first:
+      213: -8055138691191231222
+    second: Wind_Far_T_35
+  - first:
+      213: -9164192064134810948
+    second: Wind_Far_T_36
+  - first:
+      213: -746352915454164607
+    second: Wind_Far_T_37
+  - first:
+      213: 7790410531979766233
+    second: Wind_Far_T_38
+  - first:
+      213: -5269747998862313923
+    second: Wind_Far_T_39
+  - first:
+      213: 1043738875926277195
+    second: Wind_Far_T_40
+  - first:
+      213: -4759121911726930381
+    second: Wind_Far_T_41
+  - first:
+      213: 8103906318884537338
+    second: Wind_Far_T_42
+  - first:
+      213: -239974866665311644
+    second: Wind_Far_T_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wind_Far_T_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 489
+        width: 40
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808c0507748a92f50800000000000000
+      internalID: 6857196932428777480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_1
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 398
+        width: 113
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f097dc31f434f90800000000000000
+      internalID: -6970640851769159888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_2
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 430
+        width: 146
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffac846f6dc4ae80800000000000000
+      internalID: -8168177945831231491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_3
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 447
+        width: 103
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd37664b2361c0950800000000000000
+      internalID: 6416527976126903263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_4
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 541
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47cfd714a2b56cb50800000000000000
+      internalID: 6613073339885681780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_5
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 495
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba6cfffd889d6760800000000000000
+      internalID: 7452780694020582070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_6
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 530
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2801160e17f3200800000000000000
+      internalID: 161973320123712192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_7
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 526
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e905a280c91cf94c0800000000000000
+      internalID: -4278488245082632034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_8
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 530
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd526ea75c866f970800000000000000
+      internalID: 8788326920239850975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_9
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 541
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8047fc4b84269f490800000000000000
+      internalID: -7712024822484601848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_10
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 487
+        width: 87
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4210bb9364ed4d8e0800000000000000
+      internalID: -1669465168649977564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_11
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 543
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4fa5e7d905bfd10800000000000000
+      internalID: 2160409083614262448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_12
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 412
+        width: 78
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c102411255465070800000000000000
+      internalID: 8094733599024218567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_13
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 524
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580fff32071fd4bc0800000000000000
+      internalID: -3797113446860853115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_14
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 532
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b9e99ae1363c610800000000000000
+      internalID: 1640263672638905129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_15
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 396
+        width: 66
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec79943b4c862850800000000000000
+      internalID: 6351918579085573355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_16
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 533
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5482992e2d79aaf10800000000000000
+      internalID: 2281803093217192005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_17
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 508
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41420504cd3c1ec80800000000000000
+      internalID: -8295133687900527596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_18
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 512
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b95e7ceb96e09580800000000000000
+      internalID: -8822298112656778823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_19
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 406
+        width: 67
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584463ff50b5e55f0800000000000000
+      internalID: -766074805291694971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_20
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 491
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b6e577a5257ea70800000000000000
+      internalID: 8856137740750580631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_21
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 493
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8e86afc42766550800000000000000
+      internalID: 6153731615792621761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_22
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 489
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3a672eeac6c6af0800000000000000
+      internalID: -401826768363281426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_23
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 406
+        width: 64
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791f72574a5c23740800000000000000
+      internalID: 5130380235659276695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_24
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 488
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc27e9c2e8be3c1e0800000000000000
+      internalID: -2178638798850723124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_25
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 491
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaccc98d2dc7cbe40800000000000000
+      internalID: 5673546875599113386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_26
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 483
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0182a2cd16c97bc00800000000000000
+      internalID: 916372993312696336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_27
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 472
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8e39b4a403fc940800000000000000
+      internalID: 5318522780601542876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_28
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 434
+        width: 31
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7a08df4aabae660800000000000000
+      internalID: 7415944954209413029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_29
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 470
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690333cdd39c1bf00800000000000000
+      internalID: 1130906248971235478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_30
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 472
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd78da8937c05730800000000000000
+      internalID: 3985904720179396037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_31
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 489
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67beb36174693670800000000000000
+      internalID: 8518950608315529069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_32
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 423
+        width: 31
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae51706c1ed975e0800000000000000
+      internalID: -1911252353383571799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_33
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 472
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100cebb745df741b0800000000000000
+      internalID: -5672286666354671615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_34
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 478
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f62200949aecd80800000000000000
+      internalID: -8228453338159354007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_35
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 420
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0daa0fc906663090800000000000000
+      internalID: -8055138691191231222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_36
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 428
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb27ac32fdf32d080800000000000000
+      internalID: -9164192064134810948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_37
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 404
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181074d4afb64a5f0800000000000000
+      internalID: -746352915454164607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_38
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 404
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9ad1d7a191d1c60800000000000000
+      internalID: 7790410531979766233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_39
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 382
+        width: 73
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d367cf78d181ed6b0800000000000000
+      internalID: -5269747998862313923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_40
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 0
+        width: 1010
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ce9d94afa1c7e00800000000000000
+      internalID: 1043738875926277195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_41
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 344
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3360db016d334fdb0800000000000000
+      internalID: -4759121911726930381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_42
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 28
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af308265cdbd67070800000000000000
+      internalID: 8103906318884537338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wind_Far_T_43
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 4
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 462746551207bacf0800000000000000
+      internalID: -239974866665311644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wind_Far_T_0: 6857196932428777480
+      Wind_Far_T_1: -6970640851769159888
+      Wind_Far_T_10: -1669465168649977564
+      Wind_Far_T_11: 2160409083614262448
+      Wind_Far_T_12: 8094733599024218567
+      Wind_Far_T_13: -3797113446860853115
+      Wind_Far_T_14: 1640263672638905129
+      Wind_Far_T_15: 6351918579085573355
+      Wind_Far_T_16: 2281803093217192005
+      Wind_Far_T_17: -8295133687900527596
+      Wind_Far_T_18: -8822298112656778823
+      Wind_Far_T_19: -766074805291694971
+      Wind_Far_T_2: -8168177945831231491
+      Wind_Far_T_20: 8856137740750580631
+      Wind_Far_T_21: 6153731615792621761
+      Wind_Far_T_22: -401826768363281426
+      Wind_Far_T_23: 5130380235659276695
+      Wind_Far_T_24: -2178638798850723124
+      Wind_Far_T_25: 5673546875599113386
+      Wind_Far_T_26: 916372993312696336
+      Wind_Far_T_27: 5318522780601542876
+      Wind_Far_T_28: 7415944954209413029
+      Wind_Far_T_29: 1130906248971235478
+      Wind_Far_T_3: 6416527976126903263
+      Wind_Far_T_30: 3985904720179396037
+      Wind_Far_T_31: 8518950608315529069
+      Wind_Far_T_32: -1911252353383571799
+      Wind_Far_T_33: -5672286666354671615
+      Wind_Far_T_34: -8228453338159354007
+      Wind_Far_T_35: -8055138691191231222
+      Wind_Far_T_36: -9164192064134810948
+      Wind_Far_T_37: -746352915454164607
+      Wind_Far_T_38: 7790410531979766233
+      Wind_Far_T_39: -5269747998862313923
+      Wind_Far_T_4: 6613073339885681780
+      Wind_Far_T_40: 1043738875926277195
+      Wind_Far_T_41: -4759121911726930381
+      Wind_Far_T_42: 8103906318884537338
+      Wind_Far_T_43: -239974866665311644
+      Wind_Far_T_5: 7452780694020582070
+      Wind_Far_T_6: 161973320123712192
+      Wind_Far_T_7: -4278488245082632034
+      Wind_Far_T_8: 8788326920239850975
+      Wind_Far_T_9: -7712024822484601848
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
