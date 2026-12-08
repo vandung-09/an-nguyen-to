@@ -119,12 +119,6 @@ public static class AudioAssigner
         int count = 0;
         foreach (var root in scene.GetRootGameObjects())
         {
-            if (root.name == "AudioManager")
-            {
-                Object.DestroyImmediate(root);
-                changed = true;
-                continue;
-            }
             foreach (var player in root.GetComponentsInChildren<PlayerController>(true))
             {
                 if (player.GetComponent<PlayerFootsteps>() == null) { player.gameObject.AddComponent<PlayerFootsteps>(); changed = true; }

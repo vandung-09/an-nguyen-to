@@ -15876,6 +15876,89 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1001 &631490241
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3297829386677410050, guid: 4138158d1c3000240afeb17fa9a8d179, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3297829386677410050, guid: 4138158d1c3000240afeb17fa9a8d179, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3297829386677410050, guid: 4138158d1c3000240afeb17fa9a8d179, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3297829386677410050, guid: 4138158d1c3000240afeb17fa9a8d179, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3297829386677410050, guid: 4138158d1c3000240afeb17fa9a8d179, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3297829386677410050, guid: 4138158d1c3000240afeb17fa9a8d179, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3297829386677410050, guid: 4138158d1c3000240afeb17fa9a8d179, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3297829386677410050, guid: 4138158d1c3000240afeb17fa9a8d179, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3297829386677410050, guid: 4138158d1c3000240afeb17fa9a8d179, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3297829386677410050, guid: 4138158d1c3000240afeb17fa9a8d179, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6140369642640559726, guid: 4138158d1c3000240afeb17fa9a8d179, type: 3}
+      propertyPath: m_Name
+      value: AudioManager
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6140369642640559726, guid: 4138158d1c3000240afeb17fa9a8d179, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 631490243}
+  m_SourcePrefab: {fileID: 100100000, guid: 4138158d1c3000240afeb17fa9a8d179, type: 3}
+--- !u!1 &631490242 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6140369642640559726, guid: 4138158d1c3000240afeb17fa9a8d179, type: 3}
+  m_PrefabInstance: {fileID: 631490241}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &631490243
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 631490242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97597b066116af14699a0d5dcdd214a5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MusicPlayer
+  levelMusic: {fileID: 8300000, guid: 9472928d9760ba644bd278e5c2663bd6, type: 3}
+  caveMusic: {fileID: 8300000, guid: 9472928d9760ba644bd278e5c2663bd6, type: 3}
+  restMusic: {fileID: 8300000, guid: 03d4add94f9a989458302ab5088860ab, type: 3}
+  shopMusic: {fileID: 8300000, guid: a4d98136743d21b4ab56f5dbb6f3c4d0, type: 3}
+  bossMusic: {fileID: 8300000, guid: 36c66408fbdd5da49aed26331c52323e, type: 3}
+  victoryJingle: {fileID: 8300000, guid: 0cb52f6690ea9fd488e6d8ae619cdf49, type: 3}
 --- !u!1 &631900073
 GameObject:
   m_ObjectHideFlags: 0
@@ -104385,56 +104468,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 30, y: 15}
   m_EdgeRadius: 0
---- !u!1 &1817415400
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1817415402}
-  - component: {fileID: 1817415401}
-  m_Layer: 0
-  m_Name: Music
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1817415401
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1817415400}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 97597b066116af14699a0d5dcdd214a5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MusicPlayer
-  levelMusic: {fileID: 8300000, guid: 9472928d9760ba644bd278e5c2663bd6, type: 3}
-  caveMusic: {fileID: 8300000, guid: 9472928d9760ba644bd278e5c2663bd6, type: 3}
-  restMusic: {fileID: 8300000, guid: 03d4add94f9a989458302ab5088860ab, type: 3}
-  shopMusic: {fileID: 8300000, guid: a4d98136743d21b4ab56f5dbb6f3c4d0, type: 3}
-  bossMusic: {fileID: 8300000, guid: 36c66408fbdd5da49aed26331c52323e, type: 3}
-  victoryJingle: {fileID: 8300000, guid: 0cb52f6690ea9fd488e6d8ae619cdf49, type: 3}
---- !u!4 &1817415402
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1817415400}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1824275639
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -113605,4 +113638,4 @@ SceneRoots:
   - {fileID: 1202660457}
   - {fileID: 1756823863}
   - {fileID: 845611168}
-  - {fileID: 1817415402}
+  - {fileID: 631490241}

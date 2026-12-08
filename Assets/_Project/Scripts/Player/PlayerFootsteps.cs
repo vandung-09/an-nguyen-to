@@ -28,7 +28,7 @@ public class PlayerFootsteps : MonoBehaviour
             && GameInput.Horizontal != 0f && Mathf.Abs(body.linearVelocity.x) > 0.5f;
         if (running)
         {
-            source.volume = 0.35f * Settings.SfxVolume;
+            source.volume = 0.35f * Settings.SfxVolume * (AudioManager.Instance != null ? AudioManager.Instance.effectVolume : 1f);
             if (!source.isPlaying) source.Play();
         }
         else if (source.isPlaying) source.Stop();

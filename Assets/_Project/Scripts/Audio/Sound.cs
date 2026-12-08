@@ -1,74 +1,70 @@
 ﻿using System.Collections.Generic;
-using UnityEngine.Audio;
 using UnityEngine;
 
 public static class Sound
 {
-    const float HearDistance = 14f;
-
-    static AudioSource effectSource;
-    static AudioSource musicSource;
     static float musicLevel;
 
-    public static AudioClip CurrentMusic => musicSource != null && musicSource.isPlaying ? musicSource.clip : null;
+    static AudioManager Manager
+    {
+        get
+        {
+            if (AudioManager.Instance == null) Object.Instantiate(Resources.Load<AudioManager>("AudioManager"));
+            return AudioManager.Instance;
+        }
+    }
+
+    public static AudioClip CurrentMusic
+    {
+        get
+        {
+            var manager = AudioManager.Instance;
+            return manager != null && manager.musicSource.isPlaying ? manager.musicSource.clip : null;
+        }
+    }
 
     public static void Play(AudioClip clip, float volume = 1f)
     {
         if (clip == null || !Application.isPlaying) return;
-        CreateSources();
-        effectSource.PlayOneShot(clip, volume * Settings.SfxVolume);
+        var manager = Manager;
+        manager.effectSource.PlayOneShot(clip, volume * manager.effectVolume * Settings.SfxVolume);
     }
 
     public static void PlayAt(AudioClip clip, Vector3 position, float volume = 1f)
     {
+        if (clip == null || !Application.isPlaying) return;
         var cam = Camera.main;
-        if (cam != null && Vector2.Distance(cam.transform.position, position) > HearDistance) return;
+        if (cam != null && Vector2.Distance(cam.transform.position, position) > Manager.hearDistance) return;
         Play(clip, volume);
     }
 
     public static void PlayMusic(AudioClip clip, float volume = 0.55f)
     {
         if (clip == null) { StopMusic(); return; }
-        CreateSources();
+        var source = Manager.musicSource;
         musicLevel = volume;
         UpdateMusicVolume();
-        if (musicSource.clip == clip && musicSource.isPlaying) return;
-        musicSource.clip = clip;
-        musicSource.Play();
+        if (source.clip == clip && source.isPlaying) return;
+        source.clip = clip;
+        source.Play();
     }
 
     public static void StopMusic()
     {
-        if (musicSource != null) musicSource.Stop();
+        if (AudioManager.Instance != null) AudioManager.Instance.musicSource.Stop();
     }
 
     public static void PlayJingle(AudioClip clip, float volume = 0.8f)
     {
         if (clip == null) return;
-        CreateSources();
-        effectSource.PlayOneShot(clip, volume * Settings.MusicVolume);
+        var manager = Manager;
+        manager.effectSource.PlayOneShot(clip, volume * manager.musicVolume * Settings.MusicVolume);
     }
 
     public static void UpdateMusicVolume()
     {
-        if (musicSource != null) musicSource.volume = musicLevel * Settings.MusicVolume;
-    }
-
-    static void CreateSources()
-    {
-        if (effectSource != null) return;
-        var speaker = new GameObject("Loa");
-        Object.DontDestroyOnLoad(speaker);
-        var mixer = Resources.Load<AudioMixer>("GameMixer");
-
-        effectSource = speaker.AddComponent<AudioSource>();
-        effectSource.playOnAwake = false;
-        effectSource.outputAudioMixerGroup = mixer.FindMatchingGroups("SFX")[0];
-
-        musicSource = speaker.AddComponent<AudioSource>();
-        musicSource.playOnAwake = false;
-        musicSource.loop = true;
-        musicSource.outputAudioMixerGroup = mixer.FindMatchingGroups("Music")[0];
+        var manager = AudioManager.Instance;
+        if (manager != null) manager.musicSource.volume = musicLevel * manager.musicVolume * Settings.MusicVolume;
     }
 }
 
